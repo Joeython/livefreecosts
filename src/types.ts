@@ -1,0 +1,61 @@
+// Shapes of the editable JSON files in src/data. See src/data/SCHEMA.md.
+
+export type Criterion = "tax" | "reg";
+export type Role = "prime" | "co";
+export type Session = "2026" | "2027";
+export type SessionFilter = "all" | Session;
+export type BillStatus = "active" | "signed" | "failed";
+export type Outcome = "killed" | "signed" | "vetoed" | "override" | "interim-study" | "unconfirmed" | "lsr-filed" | "other";
+
+export interface Evidence {
+  /** Verbatim quote from bill text, fiscal note, or LSR title. */
+  q: string;
+  /** Where the quote comes from, e.g. "Bill text, sec. 1 (RSA 78-A:6, I)". */
+  src: string;
+}
+
+export interface Sponsor {
+  /** Legislator id (official General Court person id). Must exist in legislators.json. */
+  id: string;
+  role: Role;
+}
+
+export interface Flag {
+  id: string;
+  session: Session;
+  provisional: boolean;
+  num: string;
+  title: string;
+  town: string;
+  county: string;
+  criteria: Criterion[];
+  sponsors: Sponsor[];
+  evidence: Evidence[];
+  fiscal: string;
+  status: string;
+  outcome: Outcome;
+  /** Normalized status bucket for the map filter: active | signed | failed. */
+  billStatus: BillStatus;
+  /** Optional label, e.g. "status unconfirmed" or "2027 LSR, pre-filing". */
+  statusNote?: string;
+  textUrl: string;
+  statusUrl: string;
+  note?: string;
+}
+
+export interface Legislator {
+  id: string;
+  last: string;
+  first: string;
+  honor: string;
+  /** Copied verbatim from the official roster. Displayed as a plain field only. */
+  party: string;
+  chamber: "House" | "Senate";
+  district: string;
+  towns: string;
+  /** Official count of HB + SB filed as prime sponsor in the 2026 session, or null if unverified. */
+  y2026: number | null;
+  /** Official count of 2027 LSRs filed as prime sponsor, or null if unverified. */
+  y2027: number | null;
+  pageUrl: string;
+}

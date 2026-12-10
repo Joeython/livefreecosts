@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Hash routing means every page is served from index.html already.
+# This rule is a safety net for anyone who links to a plain path.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

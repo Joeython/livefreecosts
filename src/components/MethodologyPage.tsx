@@ -1,0 +1,404 @@
+import { SITE } from "../config";
+import { href } from "../lib/router";
+
+const TOC: [string, string][] = [
+  ["test", "The flag test"],
+  ["opt-in", "Opt-in exclusion"],
+  ["rules", "Decision rules (Dec 7, 2026)"],
+  ["examples", "What does and does not qualify"],
+  ["every-sponsor", "Applied to every sponsor"],
+  ["tallies", "How legislator tallies are counted"],
+  ["data", "Data sources and session covered"],
+  ["verification", "How each flag is verified"],
+  ["not-mean", "What a flag does not mean"],
+  ["changelog", "Update cadence and changelog"],
+  ["corrections", "Request a correction"],
+];
+
+function H({ id, children }: { id: string; children: string }) {
+  return (
+    <h2 id={id} className="section-h">
+      <a href={href.methodology(id)} className="anchor">
+        {children}
+      </a>
+    </h2>
+  );
+}
+
+export default function MethodologyPage() {
+  return (
+    <div className="page prose">
+      <div className="eyebrow">METHODOLOGY {SITE.methodologyVersion} · LAST UPDATED {SITE.lastUpdated.toUpperCase()}</div>
+      <h1 className="page-title">How flags are decided</h1>
+      <p className="lead">
+        Every flag on this map comes from one written test. The test is the same for every legislator, and every flag can
+        be checked against the official record in one click.
+      </p>
+      <nav className="toc" aria-label="On this page">
+        {TOC.map(([id, label]) => (
+          <a key={id} href={href.methodology(id)}>
+            {label}
+          </a>
+        ))}
+      </nav>
+
+      <H id="test">The flag test</H>
+      <ol>
+        <li>
+          <strong>(a) Tax or fee:</strong> the bill's text or its LBA fiscal note creates or raises a tax or fee paid by
+          residents or businesses.
+        </li>
+        <li>
+          <strong>(b) Regulation:</strong> the bill's text or fiscal note adds a new license, permit, mandate or reporting
+          requirement on residents or businesses.
+        </li>
+        <li>
+          A bill meeting either criterion gets a flag. Each flag records which criterion it meets, with a quoted line or
+          fiscal-note figure.
+        </li>
+      </ol>
+
+      <H id="opt-in">Opt-in exclusion</H>
+      <p>
+        A fee or charge paid only by people who voluntarily choose an optional add-on product or upgrade does not qualify.
+        Examples are specialty, vanity or decal plates, and optional programs.
+      </p>
+      <p>
+        Mandatory fees and taxes still qualify, including <strong>new or increased charges on use of public facilities or
+        services</strong>, such as state park parking. Fees required to work, operate a business, or comply with a law
+        still qualify.
+      </p>
+
+      <H id="rules">Decision rules (Dec 7, 2026)</H>
+      <p>
+        These rules settle cases the two criteria leave open. They apply to every bill and every sponsor in the same way.
+      </p>
+      <ol>
+        <li>
+          <strong>Local options and enabling bills are not flagged.</strong> A bill that only lets a town, city, school
+          district or other local body choose to adopt a tax, fee or rule creates nothing by itself. These bills are left
+          off the map.
+        </li>
+        <li>
+          <strong>Bans and prohibitions on residents or businesses are flagged as regulation</strong> (criterion b). The
+          flag quotes the line that sets the prohibition. A ban on an otherwise lawful product, sale, business practice,
+          property use or activity is flagged, even when criminal penalties enforce it. Higher penalties, new crimes for
+          conduct that is already unlawful or harms others (such as trespass, theft or fraud), and restrictions placed on
+          people convicted of crimes are treated as penalties and are not flagged.
+        </li>
+        <li>
+          <strong>Who pays does not matter.</strong> A new or increased mandatory tax, fee or charge on any private party
+          counts, including nonprofits, nonresidents and out-of-state businesses. Examples: HB 1293 (charitable property
+          over $1,000,000) and HB 1200 (fewer days before visiting boats must register).
+        </li>
+        <li>
+          <strong>Hidden increases count as tax or fee increases.</strong> This covers widening who pays, shortening an
+          exemption, narrowing a tax preference, or cutting a collection or retention allowance so the state collects more
+          from private parties. Example: HB 1063 cuts the meals and rooms operator allowance from 3 to 1.5 percent. A charge
+          on utility customers' bills that a bill imposes or authorizes also counts as a charge on private parties (for
+          example, HB 1539's per-kilowatt-hour charge on retail customers). This applies even when the charge replaces
+          another way of recovering the same costs, because customers still pay it. A rule change that only re-times or
+          re-labels an existing charge, with no new or larger payment shown in the text, is not counted.
+        </li>
+        <li>
+          <strong>Duties on officials, boards and state agencies are not flagged</strong> unless private parties must pay
+          or comply. Examples: HB 1051 is flagged because volunteers and contractors must undergo record checks and may
+          be charged their cost. HB 1802 (training for local board members) is not. For the education freedom account
+          program, RSA 194-F:1, XII says the program is administered by the "scholarship organization". RSA 77-G:1, XVII
+          defines that as "a charitable organization" exempt under section 501(c)(3), which is a private entity, so
+          reporting duties on the program administrator (SB 576, HB 1578) or the scholarship organization (HB 1490, HB
+          1513) are flagged.
+        </li>
+        <li>
+          <strong>Election and campaign rules are not flagged.</strong> This covers donor disclosure, committee
+          registration or certification, and candidate filings. These bills are left off the map.
+        </li>
+      </ol>
+      <p>
+        Bills that none of these rules settles are not flagged. They are kept on a short list, with a quote and a reading
+        of the text, for a decision.
+      </p>
+
+      <H id="examples">What does and does not qualify</H>
+      <div className="proscons">
+        <div className="pc pros">
+          <div className="pc-h mono">QUALIFIES</div>
+          <ul>
+            <li>
+              <a href={href.flag("HB1751")}>HB 1751</a> (2026): a 5 percent public safety surcharge on all paid parking at
+              state park facilities. A new or increased charge on use of a public facility qualifies. Criterion (a).
+            </li>
+            <li>
+              <a href={href.flag("HB1480")}>HB 1480</a> (2026): changes the meals and rooms tax from [8.5] to 9 percent.
+              Criterion (a).
+            </li>
+            <li>
+              <a href={href.flag("HB1620")}>HB 1620</a> (2026): a residential heating oil underground tank "shall be
+              removed" once out of use. Criterion (b).
+            </li>
+            <li>
+              <a href={href.flag("HB1838")}>HB 1838</a> (2026): a new $1 fee on all private passenger vehicle
+              registrations. Criterion (a). The vanity-plate increase in the same bill is excluded (see the other column).
+            </li>
+          </ul>
+        </div>
+        <div className="pc cons">
+          <div className="pc-h mono">DOES NOT QUALIFY</div>
+          <ul>
+            <li>
+              HB 1415 (2026): a $60 fee for an optional veterans specialty plate, paid only by people who choose that
+              plate. Opt-in exclusion.
+            </li>
+            <li>
+              The vanity-plate fee increase in HB 1838 ($60 to $65) is the same kind of optional add-on and is excluded.
+              The bill remains flagged for the $1 fee that applies to all private passenger registrations.
+            </li>
+            <li>HB 1199 (2026): a fee charged to other state agencies, not to residents or businesses.</li>
+            <li>SB 471 (2026): only authorizes towns to adopt a fee by local ordinance, so the bill itself creates no fee.</li>
+            <li>Tax credits, fee repeals, rate cuts, studies, commissions, and duties that bind only state agencies.</li>
+          </ul>
+        </div>
+      </div>
+
+      <H id="every-sponsor">Applied to every sponsor, regardless of party</H>
+      <p>
+        Every 2026 bill text that was screened went through the same pattern search and the same human check, whatever the
+        sponsor's party. The resulting list is whatever the test returns; it is not balanced or curated by party. Party
+        appears only as a plain field copied from the official member or Senate district page, and the site never
+        describes a legislator.
+      </p>
+
+      <H id="tallies">How legislator tallies are counted</H>
+      <ul>
+        <li>
+          Prime-sponsor flags and cosponsor flags are counted in separate columns. The headline figure is the
+          prime-sponsor count.
+        </li>
+        <li>
+          Cosponsors are included only when they are named on the official bill page (the SPONSORS line). 2027 LSRs list a
+          prime sponsor only, so they have no verified cosponsors yet.
+        </li>
+        <li>
+          The denominator Y in "X of Y bills filed as prime sponsor flagged" is the official count of House and Senate
+          bills (HB and SB) that person filed as prime sponsor in that session. For 2026, Y comes from the General Court
+          dynamic data dump (LsrsOnly.txt) fetched Dec 6, 2026. For 2027, Y is the count of LSRs filed as prime sponsor on
+          the official LSR search, as of Dec 6, 2026. Constitutional amendments and resolutions are not included in Y. If
+          Y cannot be verified it is shown as "n/a" and never estimated.
+        </li>
+        <li>
+          Provisional 2027 LSRs are counted in the 2027 (and All sessions) view and are marked as title-only. They are not
+          mixed into the 2026 X of Y figure.
+        </li>
+        <li>
+          Outcomes are tallied for prime-sponsor flags only: killed (inexpedient to legislate or died on the table),
+          signed, enacted over veto, vetoed (veto sustained), interim study, unconfirmed (final disposition not in the
+          official data), other (for example, a committee of conference report that was not signed), or LSR filed.
+        </li>
+        <li>
+          A flag is not a judgment of the legislator or their motives. Filing a bill is not passage. Every record shows the
+          bill's status. These counts are not a ranking.
+        </li>
+        <li>
+          {SITE.unscreenedNote} Legislators added in screening runs 2 and 3 have
+          their 2026 Y counted from the official sponsor and LSR dumps (prime sponsor, HB and SB only). Their 2027 Y is shown
+          as n/a unless a matching prime-sponsor LSR was found. Towns for some cosponsors are not yet recorded; their official
+          member page is linked. A few sponsors on the official sponsor list are missing from the legislator roster dump;
+          their party is shown as "not listed in roster".
+        </li>
+      </ul>
+
+      <H id="data">Data sources and session covered</H>
+      <ul>
+        <li>
+          NH General Court data dumps (LSRs, sponsors, docket and legislators):{" "}
+          <a href="https://gc.nh.gov/dynamicdatadump/" target="_blank" rel="noreferrer">
+            gc.nh.gov/dynamicdatadump
+          </a>
+        </li>
+        <li>Bill text and LBA fiscal notes from the official bill text page for each 2026 bill.</li>
+        <li>
+          2027 LSR titles from{" "}
+          <a href="https://gc.nh.gov/lsr_search/" target="_blank" rel="noreferrer">
+            gc.nh.gov/lsr_search
+          </a>{" "}
+          (172 LSRs listed on Dec 6, 2026; bill text not yet released).
+        </li>
+        <li>
+          Member pages (Towns Represented) and Senate district pages, used for towns, party, and district.
+        </li>
+        <li>Session covered: 2026 bills (verified), plus 2027 LSRs (provisional, title only).</li>
+        <li>Map boundaries: U.S. Census Bureau TIGER/Line 2024 county subdivisions (public domain).</li>
+      </ul>
+
+      <H id="verification">How each flag is verified</H>
+      <ol className="steps">
+        <li>
+          <strong>Screen.</strong> Pattern search of bill text and fiscal notes for fees, rate increases, licenses,
+          registrations and reporting duties.
+        </li>
+        <li>
+          <strong>Apply the test by hand.</strong> A person reads the section and decides whether criterion (a) or (b) is
+          met, and whether the opt-in exclusion applies.
+        </li>
+        <li>
+          <strong>Quote the evidence.</strong> The exact bill-text line or fiscal-note figure is copied verbatim with its
+          section.
+        </li>
+        <li>
+          <strong>Second check.</strong> A second reviewer opens the official link and confirms the quote before
+          publishing.
+        </li>
+        <li>
+          <strong>Label status and session.</strong> Latest docket action with its date. A 2027 LSR stays provisional until
+          its text is released and re-tested.
+        </li>
+      </ol>
+
+      <H id="not-mean">What a flag does not mean</H>
+      <ul>
+        <li>It is not a judgment of the legislator, their motives or their record.</li>
+        <li>Filing is not passage. Most flagged bills here were killed or sent to study, and every flag shows its status.</li>
+        <li>It does not say the policy is good or bad. Some flagged bills also cut another tax; the popup shows both.</li>
+        <li>
+          The map's status filters (Active, Signed into law, Failed / Killed) and the "Show historical" toggle exist only to
+          help people navigate. A bill is flagged for what it would do, whether or not it passed. By default the map shows
+          2026 bills that are active or signed into law; failed bills and 2027 LSRs are hidden until selected. Legislator
+          records always show the full history with outcomes.
+        </li>
+      </ul>
+
+      <H id="changelog">Update cadence, last updated, and changelog</H>
+      <p>
+        Last updated: {SITE.lastUpdated}. Planned cadence: weekly on Mondays, and daily during the legislative session from
+        January to June.
+      </p>
+      <div className="changelog">
+        <div className="cl-date mono">Dec 8, 2026 · v0.3 · status and session filter</div>
+        <ul>
+          <li>
+            Added a status filter to the map: chips for Active, Signed into law and Failed / Killed (each with its count),
+            and a "Show historical (prior sessions + failed)" toggle. Status comes from the official docket (gc.nh.gov).
+            Signed includes enacted over veto. Failed includes killed (inexpedient to legislate), vetoed and sustained,
+            died on the table, and interim study. Bills with no final disposition in the official docket are Active and
+            labeled "status unconfirmed".
+          </li>
+          <li>
+            The default map view is 2026 bills that are Active or Signed into law. Failed bills and the 2027 LSRs are
+            hidden until selected. The live count "N of 157 flags shown" appears on the map and at the top of "Flags in
+            view". The filter is written to the URL query string (for example ?status=active,signed&amp;session=2026) so a
+            link can open a filtered view.
+          </li>
+          <li>
+            Legislator records are unchanged and show the full history with outcomes. No flags were added or removed, and
+            the 15 bills not settled by the written rules remain unflagged.
+          </li>
+        </ul>
+        <div className="cl-date mono">Dec 7, 2026 · v0.3 · rule 2 re-check (run 5)</div>
+        <ul>
+          <li>
+            Re-checked the 113 bills that were read in full in earlier runs, before the Dec 7, 2026 rules, and contain
+            ban-type lines, against rule 2 as written above, using the official bill text. 40 are now flagged and 73 are not
+            flagged. Some of the 40 are flagged for a new mandate, reporting duty or license on businesses, or for a new tax
+            or a narrowed tax preference, under criterion (b), rule 3 or rule 4, not for a ban.
+          </li>
+          <li>
+            HB 1018: the evidence now quotes the full prohibiting sentence, the opening sentence of RSA 430:41, I ("It shall
+            be unlawful for any person to distribute, sell, or offer for sale… any of the following:"), from the official RSA
+            page, together with the new subparagraph (f) from the bill text.
+          </li>
+          <li>
+            The 15 bills not settled by the written rules were not changed; they remain unflagged pending a decision.
+          </li>
+          <li>
+            The site now shows 155 verified 2026 flags (up from 115) and 2 provisional 2027 LSRs. Legislator records were
+            added for 20 newly listed cosponsors, and 8 towns were added to the map.
+          </li>
+          <li>
+            Every 2026 bill has now been checked against the official bill text and tested under the current flag test,
+            including the Dec 7, 2026 decision rules.
+          </li>
+        </ul>
+        <div className="cl-date mono">Dec 7, 2026 · v0.3 · decision rules and text re-check</div>
+        <ul>
+          <li>
+            Added six written decision rules (see "Decision rules (Dec 7, 2026)"): local-option and enabling bills, duties on
+            officials and agencies alone, and election and campaign rules are not flagged; bans on residents or businesses
+            are flagged as regulation; any new or higher mandatory tax, fee or charge on private parties counts, including
+            nonprofits, nonresidents and out-of-state businesses; widening who pays, shortening an exemption, cutting a
+            collection allowance, and ratepayer charges a bill imposes or authorizes count as increases.
+          </li>
+          <li>
+            Re-sorted the 64 bills held as judgment calls under these rules, using quoted official text: 38 are now flagged,
+            17 are not flagged, and 9 are still not settled by the rules. Those 9 are not flagged and are listed on the
+            Sources page.
+          </li>
+          <li>
+            Re-checked against the official bill text the 466 bills first ruled out from their titles (plus 3 rows whose
+            notes cited the title). 19 are now flagged, 444 are not flagged, and 6 are not settled by the rules. Bills with
+            priority keywords and Rockingham County sponsors were read first.
+          </li>
+          <li>
+            The site now shows 115 verified 2026 flags (up from 58) and 2 provisional 2027 LSRs. Legislator records were
+            added for 63 newly listed sponsors, and 18 towns were added to the map.
+          </li>
+          <li>
+            "Flags in view" now shows each prime sponsor's party code from the official roster after the name, for example
+            "Rep. Bridle (R)". No label is shown when the roster lists no party. The legislator records table now opens
+            sorted by prime-sponsor flags (high to low), then cosponsor flags (high to low), then last name; the other sorts
+            are still available. The home page notice now reads "One written test, applied to every sponsor in every party."
+          </li>
+
+        </ul>
+        <div className="cl-date mono">Dec 6, 2026 · v0.2 · screening run 3</div>
+        <ul>
+          <li>
+            Screened the last 375 2026 bills against the v0.2 test, so all 1,155 now have a first screening. 78 were read in
+            the official text and 297 were ruled out or held from their titles alone. 22 were added as flags, each with a
+            quoted line from the official bill text, which brings the total to 58 verified 2026 flags.
+          </li>
+          <li>
+            Another 34 bills were held for a decision instead of flagged. These include bans, rulemaking-only bills,
+            local options, duties that fall mainly on charitable hospitals, and changes to tax preferences. They are not on the map.
+          </li>
+          <li>
+            Legislator records were added for 64 newly listed sponsors. Towns for prime sponsors come from official member
+            pages. For HB 1533, the member page lists no town, so the marker sits in Chichester, the first town listed for
+            Merrimack 13 in RSA 662:5.
+          </li>
+        </ul>
+        <div className="cl-date mono">Dec 6, 2026 · v0.2 · screening run 2</div>
+        <ul>
+          <li>
+            Screened 251 more 2026 bills against the v0.2 test (780 of 1,155 screened; 375 remain). 23 of them were added
+            as flags, each with a quoted line from the official bill text. HB 1594 was also added after the prior EV fee
+            was confirmed on the official RSA page.
+          </li>
+          <li>
+            Some bills were held for a decision instead of flagged. These include enabling-only or local-option bills,
+            bans, new duties on political committees, and a tax on charitable property. They are not on the map.
+          </li>
+          <li>Added the outcomes "enacted over veto" (HB 2026) and "vetoed (veto sustained)" (SB 627).</li>
+          <li>Legislator records and denominators were updated for 71 newly listed sponsors.</li>
+        </ul>
+        <div className="cl-date mono">Dec 6, 2026 · v0.2</div>
+        <ul>
+          <li>Added legislator records: prime and cosponsor counts, criterion breakdown, prime-flag outcomes, and X of Y bills filed as prime sponsor.</li>
+          <li>
+            Added the opt-in exclusion to the flag test. New or increased charges on use of public facilities or services
+            qualify; fees required to work, operate a business, or comply still qualify.
+          </li>
+          <li>Removed HB 1415 (optional $60 veterans specialty plate) from the flag list. It is now a "does not qualify" example.</li>
+          <li>Narrowed HB 1838 to the new $1 fee on all private passenger vehicle registrations; the vanity-plate increase is excluded.</li>
+          <li>Confirmed HB 1751 stays flagged as a charge on use of a public facility (state park parking).</li>
+        </ul>
+      </div>
+
+      <H id="corrections">Request a correction</H>
+      <p>
+        Email <span className="mono">{SITE.correctionsEmail}</span> <span className="placeholder">placeholder</span>.
+        Include the bill number, what is wrong, and a link to the official source. Corrections are acknowledged within 2
+        business days and logged in the changelog with the date and the change.
+      </p>
+    </div>
+  );
+}
