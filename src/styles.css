@@ -201,6 +201,8 @@ h1, h2, h3 { letter-spacing: -0.02em; }
 /* Status filter (Dec 8, 2026) */
 .filter-label { font-size: 11px; letter-spacing: 0.08em; color: var(--dim); }
 .chip-group { display: inline-flex; flex-wrap: wrap; gap: 8px; }
+.status-group { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.status-group .filter-label { white-space: nowrap; }
 .chip-n { font-family: var(--mono, ui-monospace, monospace); font-size: 11px; opacity: 0.8; margin-left: 4px; }
 .map-card { position: relative; }
 .map-count {

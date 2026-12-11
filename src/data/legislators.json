@@ -7,7 +7,7 @@
     "party": "R",
     "chamber": "Senate",
     "y2026": 10,
-    "y2027": null,
+    "y2027": 6,
     "district": "Senate District 22",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district22.aspx"
@@ -48,7 +48,7 @@
     "district": "Senate District 24",
     "towns": "Exeter, Greenland, Hampton, Hampton Falls, North Hampton, Stratham, Rye",
     "y2026": 16,
-    "y2027": 0,
+    "y2027": 3,
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district24.aspx"
   },
   {
@@ -74,7 +74,7 @@
     "district": "Merrimack 5",
     "towns": "Andover, Danbury, Hill, Salisbury, Webster",
     "y2026": 2,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9920"
   },
   {
@@ -124,7 +124,7 @@
     "party": "R",
     "chamber": "Senate",
     "y2026": 15,
-    "y2027": 3,
+    "y2027": null,
     "district": "Senate District 12",
     "towns": "Nashua (Wards 1, 2, 5), Brookline, Greenville, Hollis, Mason, New Ipswich, Rindge",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district12.aspx"
@@ -137,7 +137,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 8,
     "district": "Rockingham 38",
     "towns": "Greenland, North Hampton, Rye",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10885"
@@ -150,7 +150,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 3,
     "district": "Grafton 4",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10762"
@@ -191,7 +191,7 @@
     "district": "Grafton 1",
     "towns": "Bath, Lisbon, Littleton, Lyman, Monroe, Sugar Hill",
     "y2026": 12,
-    "y2027": 21,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11320"
   },
   {
@@ -228,7 +228,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 6,
-    "y2027": 4,
+    "y2027": 6,
     "district": "Carroll 4",
     "towns": "Brookfield, Eaton, Effingham, Freedom, Wakefield",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10578"
@@ -254,7 +254,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 3,
     "district": "Rockingham 36",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9941"
@@ -267,7 +267,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 4,
-    "y2027": 1,
+    "y2027": null,
     "district": "Hillsborough 44",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9919"
@@ -282,7 +282,7 @@
     "district": "Senate District 19",
     "towns": "Derry, Hampstead, and Windham",
     "y2026": 12,
-    "y2027": 0,
+    "y2027": 10,
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district19.aspx"
   },
   {
@@ -293,9 +293,9 @@
     "party": "D",
     "chamber": "House",
     "y2026": 5,
-    "y2027": null,
+    "y2027": 3,
     "district": "Strafford 13",
-    "towns": "Dover Ward: 6",
+    "towns": "Dover Ward 6",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=678"
   },
   {
@@ -319,7 +319,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 2,
     "district": "Grafton 8",
     "towns": "Ashland, Holderness, Plymouth",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10765"
@@ -334,8 +334,21 @@
     "district": "Hillsborough 8",
     "towns": "Nashua Ward 6",
     "y2026": 0,
-    "y2027": 0,
+    "y2027": 7,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=679"
+  },
+  {
+    "id": "9861",
+    "last": "Bordes",
+    "first": "Mike",
+    "honor": "Rep.",
+    "party": "R",
+    "chamber": "House",
+    "district": "Belknap 5",
+    "towns": "Laconia Wards 1, 3, 4, 5, 6",
+    "y2026": 1,
+    "y2027": 7,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9861"
   },
   {
     "id": "10347",
@@ -358,7 +371,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 7,
     "district": "Merrimack 15",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11235"
@@ -373,7 +386,7 @@
     "district": "Rockingham 29",
     "towns": "Hampton",
     "y2026": 4,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11419"
   },
   {
@@ -423,7 +436,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 5,
     "district": "Carroll 2",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9044"
@@ -438,7 +451,7 @@
     "district": "Strafford 10",
     "towns": "Durham",
     "y2026": 3,
-    "y2027": 0,
+    "y2027": 7,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=974"
   },
   {
@@ -449,7 +462,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 4,
     "district": "Strafford 12",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11524"
@@ -464,7 +477,7 @@
     "district": "Rockingham 10",
     "towns": "Newfields, Newmarket",
     "y2026": 3,
-    "y2027": 1,
+    "y2027": 6,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=687"
   },
   {
@@ -488,7 +501,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 5,
     "district": "Merrimack 8",
     "towns": "Bradford, Henniker, Warner",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9923"
@@ -501,7 +514,7 @@
     "party": "R",
     "chamber": "Senate",
     "y2026": 7,
-    "y2027": null,
+    "y2027": 0,
     "district": "Senate District 14",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district14.aspx"
@@ -514,7 +527,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 3,
     "district": "Hillsborough 11",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11194"
@@ -529,7 +542,7 @@
     "district": "Sullivan 6",
     "towns": "Claremont Wards 1, 2, 3; Croydon",
     "y2026": 1,
-    "y2027": 0,
+    "y2027": 2,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=427"
   },
   {
@@ -540,7 +553,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 0,
     "district": "Belknap 2",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10733"
@@ -553,7 +566,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 5,
-    "y2027": null,
+    "y2027": 8,
     "district": "Merrimack 9",
     "towns": "Bow, Hopkinton",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11230"
@@ -568,7 +581,7 @@
     "y2026": 3,
     "y2027": null,
     "district": "Hillsborough 26",
-    "towns": "Manchester Ward: 7",
+    "towns": "Manchester Ward 7",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=7267"
   },
   {
@@ -579,7 +592,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 8,
-    "y2027": null,
+    "y2027": 7,
     "district": "Belknap 7",
     "towns": "Barnstead",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=8274"
@@ -605,7 +618,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 4,
-    "y2027": null,
+    "y2027": 17,
     "district": "Grafton 15",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10769"
@@ -631,7 +644,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 0,
     "district": "Carroll 3",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=694"
@@ -670,7 +683,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 10,
-    "y2027": null,
+    "y2027": 14,
     "district": "Sullivan 8",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10910"
@@ -685,7 +698,7 @@
     "district": "Hillsborough 11",
     "towns": "Nashua Ward 8",
     "y2026": 2,
-    "y2027": 0,
+    "y2027": 5,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10785"
   },
   {
@@ -696,7 +709,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 4,
     "district": "Hillsborough 43",
     "towns": "Milford",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9097"
@@ -709,7 +722,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 2,
     "district": "Coos 2",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9882"
@@ -724,7 +737,7 @@
     "district": "Rockingham 29",
     "towns": "Hampton",
     "y2026": 1,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10887"
   },
   {
@@ -735,7 +748,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 3,
-    "y2027": 1,
+    "y2027": 9,
     "district": "Strafford 3",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11424"
@@ -748,7 +761,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 2,
     "district": "Rockingham 18",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=570"
@@ -828,7 +841,7 @@
     "district": "Rockingham 16",
     "towns": "Londonderry",
     "y2026": 4,
-    "y2027": 1,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10693"
   },
   {
@@ -839,7 +852,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 0,
-    "y2027": 1,
+    "y2027": null,
     "district": "Hillsborough 20",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10644"
@@ -865,7 +878,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 4,
     "district": "Merrimack 7",
     "towns": "New London, Newbury",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=700"
@@ -930,7 +943,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": 2,
+    "y2027": 9,
     "district": "Grafton 8",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9059"
@@ -943,7 +956,7 @@
     "party": "D",
     "chamber": "Senate",
     "y2026": 12,
-    "y2027": null,
+    "y2027": 13,
     "district": "Senate District 10",
     "towns": "Alstead, Chesterfield, Dublin, Hancock, Harrisville, Keene, Marlborough, Nelson, Peterborough, Roxbury, Sullivan, Surry, Swanzey, Walpole, Westmoreland",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district10.aspx"
@@ -956,7 +969,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 2,
     "district": "Rockingham 13",
     "towns": "Derry",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10691"
@@ -995,7 +1008,7 @@
     "party": "R",
     "chamber": "Senate",
     "y2026": 17,
-    "y2027": 3,
+    "y2027": 20,
     "district": "Senate District 23",
     "towns": "Brentwood, Chester, Danville, East Kingston, Epping, Fremont, Kensington, Kingston, Newton, Sandown, Seabrook, South Hampton",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district23.aspx"
@@ -1008,9 +1021,9 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 6,
     "district": "Cheshire 15",
-    "towns": "Chesterfield, Hinsdale, Keene Wards: 1, 3, 4, 5, Surry, Walpole, Westmoreland",
+    "towns": "Chesterfield, Hinsdale, Keene Wards 1, 3, 4, 5, Surry, Walpole, Westmoreland",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10748"
   },
   {
@@ -1023,7 +1036,7 @@
     "district": "Hillsborough 29",
     "towns": "Goffstown",
     "y2026": 1,
-    "y2027": 1,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11363"
   },
   {
@@ -1060,10 +1073,23 @@
     "party": "R",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 1,
     "district": "Strafford 2",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10714"
+  },
+  {
+    "id": "10729",
+    "last": "Grant",
+    "first": "George",
+    "honor": "Rep.",
+    "party": "R",
+    "chamber": "House",
+    "district": "Sullivan 5",
+    "towns": "Springfield, Sunapee",
+    "y2026": 1,
+    "y2027": 1,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10729"
   },
   {
     "id": "10781",
@@ -1112,7 +1138,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 3,
     "district": "Cheshire 16",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11171"
@@ -1125,7 +1151,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 1,
     "district": "Hillsborough 34",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11212"
@@ -1138,7 +1164,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 4,
     "district": "Grafton 12",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9889"
@@ -1157,6 +1183,19 @@
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11313"
   },
   {
+    "id": "9293",
+    "last": "Harb",
+    "first": "Robert",
+    "honor": "Rep.",
+    "party": "R",
+    "chamber": "House",
+    "district": "Rockingham 20",
+    "towns": "Newton, Plaistow, South Hampton",
+    "y2026": 1,
+    "y2027": 1,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9293"
+  },
+  {
     "id": "5122",
     "last": "Harrington",
     "first": "Michael",
@@ -1164,7 +1203,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 5,
-    "y2027": null,
+    "y2027": 3,
     "district": "Strafford 18",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=5122"
@@ -1179,7 +1218,7 @@
     "district": "Hillsborough 10",
     "towns": "Nashua Ward 9",
     "y2026": 0,
-    "y2027": 0,
+    "y2027": 6,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=720"
   },
   {
@@ -1203,7 +1242,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 8,
     "district": "Cheshire 6",
     "towns": "Chesterfield, Hinsdale, Westmoreland",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=8479"
@@ -1244,7 +1283,7 @@
     "district": "Hillsborough 41",
     "towns": "Manchester Wards 2, 4, 5, 7",
     "y2026": 0,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11221"
   },
   {
@@ -1281,7 +1320,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 7,
-    "y2027": 4,
+    "y2027": 18,
     "district": "Strafford 10",
     "towns": "Durham",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=579"
@@ -1296,7 +1335,7 @@
     "district": "Strafford 4",
     "towns": "Barrington, Strafford",
     "y2026": 4,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10004"
   },
   {
@@ -1309,7 +1348,7 @@
     "district": "Strafford 20",
     "towns": "Dover Ward 4, Durham, Lee, Madbury",
     "y2026": 2,
-    "y2027": 0,
+    "y2027": 3,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10903"
   },
   {
@@ -1322,7 +1361,7 @@
     "district": "Cheshire 14",
     "towns": "Rindge",
     "y2026": 7,
-    "y2027": 1,
+    "y2027": 10,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=414"
   },
   {
@@ -1335,7 +1374,7 @@
     "district": "Senate District 7",
     "towns": "Alexandria, Andover, Boscawen, Bradford, Bridgewater, Bristol, Danbury, Franklin, Goshen, Grafton, Hebron, Henniker, Hill, Hillsborough, Newbury, Orange, Salisbury, Sutton, Tilton, Warner, Webster, and Wilmot",
     "y2026": 12,
-    "y2027": 4,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district07.aspx"
   },
   {
@@ -1348,8 +1387,21 @@
     "y2026": 1,
     "y2027": null,
     "district": "Cheshire 15",
-    "towns": "Chesterfield, Hinsdale, Keene Wards: 1, 3, 4, 5, Surry, Walpole, Westmoreland",
+    "towns": "Chesterfield, Hinsdale, Keene Wards 1, 3, 4, 5, Surry, Walpole, Westmoreland",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11170"
+  },
+  {
+    "id": "10749",
+    "last": "Jones",
+    "first": "Philip",
+    "honor": "Rep.",
+    "party": "D",
+    "chamber": "House",
+    "district": "Cheshire 3",
+    "towns": "Keene Ward 5",
+    "y2026": 0,
+    "y2027": 6,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10749"
   },
   {
     "id": "10782",
@@ -1359,7 +1411,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 1,
     "district": "Hillsborough 7",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10782"
@@ -1385,7 +1437,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 3,
-    "y2027": 2,
+    "y2027": null,
     "district": "Hillsborough 18",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11354"
@@ -1398,7 +1450,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 1,
     "district": "Rockingham 30",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=736"
@@ -1424,7 +1476,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 3,
     "district": "Rockingham 12",
     "towns": "Stratham",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10856"
@@ -1437,7 +1489,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 5,
-    "y2027": null,
+    "y2027": 0,
     "district": "Hillsborough 32",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9895"
@@ -1450,7 +1502,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 4,
-    "y2027": 1,
+    "y2027": null,
     "district": "Coos 7",
     "towns": "Berlin, Carroll, Jefferson, Kilkenny, Whitefield",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10612"
@@ -1465,7 +1517,7 @@
     "district": "Rockingham 17",
     "towns": "Windham",
     "y2026": 4,
-    "y2027": 1,
+    "y2027": 3,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10695"
   },
   {
@@ -1489,7 +1541,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": 1,
+    "y2027": 5,
     "district": "Strafford 17",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10900"
@@ -1504,7 +1556,7 @@
     "district": "Merrimack 16",
     "towns": "Concord Ward 2",
     "y2026": 3,
-    "y2027": 0,
+    "y2027": 6,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9156"
   },
   {
@@ -1517,7 +1569,7 @@
     "district": "Senate District 2",
     "towns": "Ashland, Belmont, Campton, Center Harbor, Gilford, Holderness, Laconia, Meredith, New Hampton, Sanbornton, Sandwich, and Thornton",
     "y2026": 15,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district02.aspx"
   },
   {
@@ -1530,7 +1582,7 @@
     "district": "Hillsborough 14",
     "towns": "Litchfield",
     "y2026": 1,
-    "y2027": 0,
+    "y2027": 1,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=8331"
   },
   {
@@ -1543,7 +1595,7 @@
     "district": "Rockingham 13",
     "towns": "Derry",
     "y2026": 10,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9935"
   },
   {
@@ -1554,7 +1606,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 0,
-    "y2027": 1,
+    "y2027": 3,
     "district": "Hillsborough 34",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10814"
@@ -1567,7 +1619,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 1,
     "district": "Hillsborough 33",
     "towns": "Peterborough, Sharon",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=450"
@@ -1593,7 +1645,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 19,
-    "y2027": 1,
+    "y2027": 5,
     "district": "Rockingham 32",
     "towns": "Brentwood, Danville, Fremont",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9940"
@@ -1606,7 +1658,7 @@
     "party": "D",
     "chamber": "Senate",
     "y2026": 4,
-    "y2027": null,
+    "y2027": 9,
     "district": "Senate District 20",
     "towns": "Manchester (Wards 2, 3, 4, 10, 11, 12)",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district20.aspx"
@@ -1621,7 +1673,7 @@
     "district": "Hillsborough 26",
     "towns": "Manchester Ward 7",
     "y2026": 10,
-    "y2027": 0,
+    "y2027": 1,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11177"
   },
   {
@@ -1658,7 +1710,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 4,
-    "y2027": null,
+    "y2027": 1,
     "district": "Grafton 7",
     "towns": "Campton",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11181"
@@ -1673,7 +1725,7 @@
     "district": "Rockingham 16",
     "towns": "Londonderry",
     "y2026": 0,
-    "y2027": 1,
+    "y2027": 3,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=635"
   },
   {
@@ -1684,7 +1736,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 5,
-    "y2027": null,
+    "y2027": 11,
     "district": "Merrimack 9",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=880"
@@ -1697,7 +1749,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 7,
-    "y2027": null,
+    "y2027": 8,
     "district": "Carroll 6",
     "towns": "Tuftonboro, Wolfeboro",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9411"
@@ -1710,7 +1762,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 2,
-    "y2027": 2,
+    "y2027": null,
     "district": "Rockingham 16",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9951"
@@ -1723,7 +1775,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 4,
     "district": "Rockingham 23",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9224"
@@ -1736,7 +1788,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 0,
     "district": "Rockingham 24",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=742"
@@ -1762,7 +1814,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 1,
     "district": "Rockingham 25",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10705"
@@ -1775,7 +1827,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 4,
     "district": "Hillsborough 9",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11192"
@@ -1790,7 +1842,7 @@
     "district": "Rockingham 12",
     "towns": "Stratham",
     "y2026": 6,
-    "y2027": 0,
+    "y2027": 7,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10857"
   },
   {
@@ -1801,7 +1853,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 10,
-    "y2027": null,
+    "y2027": 6,
     "district": "Rockingham 18",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11413"
@@ -1827,7 +1879,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 1,
     "district": "Hillsborough 44",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10667"
@@ -1840,7 +1892,7 @@
     "party": "R",
     "chamber": "Senate",
     "y2026": 6,
-    "y2027": null,
+    "y2027": 12,
     "district": "Senate District 3",
     "towns": "Albany, Bartlett, Bean's Grant, Bean's Purchase, Brookfield, Chandler's Purchase, Chatham, Conway, Crawford's Purchase, Cutt's Grant, Eaton, Effingham, Freedom, Green's Grant, Hadley's Purchase, Hale's Location, Hart's Location, Jackson, Lincoln, Livermore, Madison, Martin's Location, Middleton, Milton, Moultonborough, Ossipee, Pinkham's Grant, Sargent's Purchase, Tamworth, Thompson and Meserve's Purchase, Tuftonboro, Wakefield, Waterville Valley, Wolfeboro",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district03.aspx"
@@ -1853,7 +1905,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 1,
-    "y2027": 1,
+    "y2027": 3,
     "district": "Rockingham 25",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10706"
@@ -1879,7 +1931,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 4,
-    "y2027": 2,
+    "y2027": 17,
     "district": "Hillsborough 35",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=6966"
@@ -1892,7 +1944,7 @@
     "party": "R",
     "chamber": "Senate",
     "y2026": 15,
-    "y2027": 6,
+    "y2027": null,
     "district": "Senate District 11",
     "towns": "Amherst, Merrimack, Milford, Wilton",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district11.aspx"
@@ -1931,7 +1983,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 1,
-    "y2027": 1,
+    "y2027": null,
     "district": "Hillsborough 15",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=859"
@@ -1959,7 +2011,7 @@
     "y2026": 4,
     "y2027": null,
     "district": "Rockingham 37",
-    "towns": "New Castle, Newington, Portsmouth Wards: 1, 5",
+    "towns": "New Castle, Newington, Portsmouth Wards 1, 5",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9226"
   },
   {
@@ -1983,9 +2035,9 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": 1,
+    "y2027": 16,
     "district": "Strafford 21",
-    "towns": "Dover Wards: 1, 2, 3, 5, 6",
+    "towns": "Dover Wards 1, 2, 3, 5, 6",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11291"
   },
   {
@@ -2009,7 +2061,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 0,
     "district": "Rockingham 7",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11399"
@@ -2022,7 +2074,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 5,
-    "y2027": 7,
+    "y2027": 21,
     "district": "Merrimack 4",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=7144"
@@ -2063,7 +2115,7 @@
     "district": "Grafton 12",
     "towns": "Hanover, Lyme",
     "y2026": 4,
-    "y2027": 0,
+    "y2027": 3,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9890"
   },
   {
@@ -2076,7 +2128,7 @@
     "district": "Rockingham 29",
     "towns": "Hampton",
     "y2026": 10,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=755"
   },
   {
@@ -2089,7 +2141,7 @@
     "district": "Senate District 16",
     "towns": "Manchester Ward 1, Candia, Goffstown, Hooksett, and Raymond",
     "y2026": 13,
-    "y2027": 4,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district16.aspx"
   },
   {
@@ -2100,7 +2152,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 1,
-    "y2027": 1,
+    "y2027": 10,
     "district": "Hillsborough 27",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11360"
@@ -2113,7 +2165,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 11,
     "district": "Hillsborough 12",
     "towns": "Merrimack",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9089"
@@ -2126,7 +2178,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 5,
-    "y2027": 1,
+    "y2027": 11,
     "district": "Hillsborough 20",
     "towns": "Manchester (Ward 9)",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10799"
@@ -2139,7 +2191,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 2,
     "district": "Hillsborough 37",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9095"
@@ -2152,7 +2204,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 2,
     "district": "Rockingham 4",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11396"
@@ -2167,7 +2219,7 @@
     "district": "Belknap 6",
     "towns": "Gilford, Gilmanton, Laconia Ward 2",
     "y2026": 3,
-    "y2027": 1,
+    "y2027": 11,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10574"
   },
   {
@@ -2191,7 +2243,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 8,
     "district": "Cheshire 4",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10750"
@@ -2204,7 +2256,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 10,
-    "y2027": 1,
+    "y2027": null,
     "district": "Hillsborough 2",
     "towns": "Bedford",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10626"
@@ -2223,6 +2275,19 @@
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=639"
   },
   {
+    "id": "11167",
+    "last": "O'Rorke",
+    "first": "Terri",
+    "honor": "Rep.",
+    "party": "D",
+    "chamber": "House",
+    "district": "Cheshire 7",
+    "towns": "Keene Ward 2",
+    "y2026": 1,
+    "y2027": 4,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11167"
+  },
+  {
     "id": "968",
     "last": "Ohm",
     "first": "Bill",
@@ -2230,9 +2295,9 @@
     "party": "R",
     "chamber": "House",
     "y2026": 1,
-    "y2027": 2,
+    "y2027": null,
     "district": "Hillsborough 10",
-    "towns": "Nashua Ward: 9",
+    "towns": "Nashua Ward 9",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=968"
   },
   {
@@ -2256,7 +2321,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 5,
-    "y2027": 1,
+    "y2027": null,
     "district": "Rockingham 2",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=901"
@@ -2269,7 +2334,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 3,
-    "y2027": 1,
+    "y2027": 4,
     "district": "Coos 3",
     "towns": "Colebrook, Columbia, Erving's Location, Stewartstown",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10609"
@@ -2297,7 +2362,7 @@
     "district": "Carroll 1",
     "towns": "Conway",
     "y2026": 2,
-    "y2027": 0,
+    "y2027": 6,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10741"
   },
   {
@@ -2321,7 +2386,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 13,
     "district": "Cheshire 8",
     "towns": "Harrisville, Marlborough, Nelson, Roxbury, Sullivan",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9874"
@@ -2334,7 +2399,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 7,
-    "y2027": 1,
+    "y2027": null,
     "district": "Hillsborough 36",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9910"
@@ -2349,7 +2414,7 @@
     "district": "Senate District 17",
     "towns": "Allenstown, Barnstead, Canterbury, Chichester, Deerfield, Epsom, Loudon, Northfield, Northwood, Nottingham, Pembroke, and Pittsfield",
     "y2026": 14,
-    "y2027": 1,
+    "y2027": 3,
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district17.aspx"
   },
   {
@@ -2360,7 +2425,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 4,
     "district": "Rockingham 34",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=8749"
@@ -2373,7 +2438,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 2,
     "district": "Hillsborough 14",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11350"
@@ -2388,7 +2453,7 @@
     "district": "Rockingham 16",
     "towns": "Londonderry",
     "y2026": 6,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10694"
   },
   {
@@ -2401,7 +2466,7 @@
     "district": "Senate District 21",
     "towns": "Durham, Lee, Madbury, New Castle, Newfields, Newington, Newmarket, and Portsmouth",
     "y2026": 14,
-    "y2027": 0,
+    "y2027": 2,
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district21.aspx"
   },
   {
@@ -2464,7 +2529,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 5,
-    "y2027": null,
+    "y2027": 2,
     "district": "Rockingham 17",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10697"
@@ -2477,7 +2542,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 3,
     "district": "Rockingham 19",
     "towns": "Hampton Falls, Kensington",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10700"
@@ -2505,7 +2570,7 @@
     "y2026": 8,
     "y2027": null,
     "district": "Strafford 19",
-    "towns": "Rochester Wards: 1, 2, 3, 4, 6",
+    "towns": "Rochester Wards 1, 2, 3, 4, 6",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10726"
   },
   {
@@ -2531,7 +2596,7 @@
     "district": "Hillsborough 17",
     "towns": "Manchester Ward 2",
     "y2026": 6,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=2458"
   },
   {
@@ -2542,7 +2607,7 @@
     "party": "D",
     "chamber": "Senate",
     "y2026": 14,
-    "y2027": null,
+    "y2027": 13,
     "district": "Senate District 5",
     "towns": "Canaan, Cornish, Dorchester, Enfield, Grantham, Groton, Hanover, Lebanon, Lyme, New London, Orford, Plainfield, Plymouth, Springfield, Wentworth",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district05.aspx"
@@ -2555,7 +2620,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 8,
     "district": "Hillsborough 5",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10779"
@@ -2570,7 +2635,7 @@
     "district": "Rockingham 10",
     "towns": "Newfields, Newmarket",
     "y2026": 15,
-    "y2027": 0,
+    "y2027": 89,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=8613"
   },
   {
@@ -2581,7 +2646,7 @@
     "party": "D",
     "chamber": "Senate",
     "y2026": 12,
-    "y2027": null,
+    "y2027": 0,
     "district": "Senate District 15",
     "towns": "Bow, Concord, Hopkinton",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district15.aspx"
@@ -2620,7 +2685,7 @@
     "party": "R",
     "chamber": "Senate",
     "y2026": 11,
-    "y2027": 4,
+    "y2027": null,
     "district": "Senate District 9",
     "towns": "Bedford, Fitzwilliam, Greenfield, Hinsdale, Jaffrey, Lyndeborough, Mont Vernon, New Boston, Richmond, Sharon, Temple, Troy, Winchester",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district09.aspx"
@@ -2646,7 +2711,7 @@
     "party": "R",
     "chamber": "Senate",
     "y2026": 14,
-    "y2027": null,
+    "y2027": 10,
     "district": "Senate District 1",
     "towns": "Atkinson & Gilmanton Academy Grant, Bath, Benton, Berlin, Bethlehem, Cambridge, Carroll, Clarksville, Colebrook, Columbia, Dalton, Dix's Grant, Dixville, Dummer, Easton, Ellsworth, Errol, Erving's Location, Franconia, Gorham, Haverhill, Jefferson, Kilkenny, Lancaster, Landaff, Lisbon, Littleton, Low, Burbank's Grant, Lyman, Milan, Millsfield, Monroe, Northumberland, Odell, Piermont, Pittsburg, Randolph, Rumney, Second College Grant, Shelburne, Stark, Stewartstown, Stratford, Success, Sugar Hill, Warren, Wentworth's Location, Whitefield, Woodstock",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district01.aspx"
@@ -2672,7 +2737,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 0,
     "district": "Hillsborough 2",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10407"
@@ -2698,7 +2763,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 14,
-    "y2027": null,
+    "y2027": 18,
     "district": "Rockingham 31",
     "towns": "Auburn, Candia, Chester, Deerfield",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9272"
@@ -2711,7 +2776,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": 1,
+    "y2027": 7,
     "district": "Hillsborough 12",
     "towns": "Merrimack",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9090"
@@ -2737,10 +2802,23 @@
     "party": "D",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 4,
     "district": "Hillsborough 9",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11193"
+  },
+  {
+    "id": "10832",
+    "last": "Sargent",
+    "first": "Gregory",
+    "honor": "Rep.",
+    "party": "D",
+    "chamber": "House",
+    "district": "Merrimack 7",
+    "towns": "New London, Newbury",
+    "y2026": 0,
+    "y2027": 3,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10832"
   },
   {
     "id": "771",
@@ -2750,7 +2828,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 6,
     "district": "Merrimack 6",
     "towns": "Sutton, Wilmot",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=771"
@@ -2763,9 +2841,9 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 5,
     "district": "Strafford 14",
-    "towns": "Dover Ward: 1",
+    "towns": "Dover Ward 1",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=496"
   },
   {
@@ -2776,7 +2854,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 0,
-    "y2027": 1,
+    "y2027": null,
     "district": "Hillsborough 2",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=4027"
@@ -2789,7 +2867,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 0,
-    "y2027": 2,
+    "y2027": 8,
     "district": "Merrimack 29",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=8858"
@@ -2828,7 +2906,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 2,
     "district": "Hillsborough 21",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9077"
@@ -2841,7 +2919,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 4,
-    "y2027": 1,
+    "y2027": 8,
     "district": "Strafford 10",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10896"
@@ -2880,7 +2958,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 3,
     "district": "Rockingham 33",
     "towns": "Exeter, Newfields, Newmarket, Stratham",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=904"
@@ -2893,7 +2971,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 1,
     "district": "Hillsborough 32",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10653"
@@ -2919,7 +2997,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 2,
     "district": "Rockingham 28",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11268"
@@ -2934,7 +3012,7 @@
     "district": "Grafton 12",
     "towns": "Hanover, Lyme",
     "y2026": 1,
-    "y2027": 0,
+    "y2027": 2,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11184"
   },
   {
@@ -2958,7 +3036,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 6,
     "district": "Sullivan 3",
     "towns": "Charlestown, Newport, Unity",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9950"
@@ -2984,7 +3062,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 0,
     "district": "Hillsborough 25",
     "towns": "Manchester (Ward 5)",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10801"
@@ -2999,7 +3077,7 @@
     "district": "Grafton 13",
     "towns": "Lebanon Ward 1",
     "y2026": 2,
-    "y2027": 0,
+    "y2027": 4,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9063"
   },
   {
@@ -3012,7 +3090,7 @@
     "district": "Grafton 3",
     "towns": "Easton, Lincoln, Livermore, Woodstock",
     "y2026": 1,
-    "y2027": 1,
+    "y2027": 10,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9058"
   },
   {
@@ -3023,7 +3101,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": null,
+    "y2027": 2,
     "district": "Grafton 2",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10761"
@@ -3036,7 +3114,7 @@
     "party": "R",
     "chamber": "Senate",
     "y2026": 12,
-    "y2027": 7,
+    "y2027": null,
     "district": "Senate District 18",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district18.aspx"
@@ -3049,7 +3127,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 18,
-    "y2027": 3,
+    "y2027": 14,
     "district": "Rockingham 25",
     "towns": "Salem",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=779"
@@ -3077,7 +3155,7 @@
     "y2026": 5,
     "y2027": null,
     "district": "Hillsborough 11",
-    "towns": "Nashua Ward: 8",
+    "towns": "Nashua Ward 8",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9117"
   },
   {
@@ -3088,9 +3166,9 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 4,
     "district": "Hillsborough 40",
-    "towns": "Manchester Wards: 1, 3, 10, 11, 12",
+    "towns": "Manchester Wards 1, 3, 10, 11, 12",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10820"
   },
   {
@@ -3101,7 +3179,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 0,
-    "y2027": null,
+    "y2027": 0,
     "district": "Hillsborough 1",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10624"
@@ -3140,7 +3218,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 4,
-    "y2027": null,
+    "y2027": 3,
     "district": "Merrimack 25",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10980"
@@ -3166,7 +3244,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 8,
-    "y2027": 1,
+    "y2027": 20,
     "district": "Hillsborough 12",
     "towns": "Merrimack",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9093"
@@ -3194,7 +3272,7 @@
     "district": "Rockingham 13",
     "towns": "Derry",
     "y2026": 0,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=8408"
   },
   {
@@ -3218,7 +3296,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 4,
-    "y2027": null,
+    "y2027": 4,
     "district": "Rockingham 6",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9999"
@@ -3231,7 +3309,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 3,
-    "y2027": null,
+    "y2027": 0,
     "district": "Hillsborough 13",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=520"
@@ -3259,7 +3337,7 @@
     "district": "Rockingham 5",
     "towns": "Epping",
     "y2026": 2,
-    "y2027": 0,
+    "y2027": 1,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9210"
   },
   {
@@ -3272,7 +3350,7 @@
     "district": "Rockingham 25",
     "towns": "Salem",
     "y2026": 1,
-    "y2027": 0,
+    "y2027": null,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9938"
   },
   {
@@ -3283,7 +3361,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 4,
-    "y2027": null,
+    "y2027": 9,
     "district": "Hillsborough 34",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9905"
@@ -3311,7 +3389,7 @@
     "district": "Strafford 15",
     "towns": "Dover Ward 2",
     "y2026": 9,
-    "y2027": 1,
+    "y2027": 10,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11286"
   },
   {
@@ -3322,9 +3400,9 @@
     "party": "R",
     "chamber": "House",
     "y2026": 4,
-    "y2027": 1,
+    "y2027": null,
     "district": "Strafford 19",
-    "towns": "Rochester Wards: 1, 2, 3, 4, 6",
+    "towns": "Rochester Wards 1, 2, 3, 4, 6",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10716"
   },
   {
@@ -3337,7 +3415,7 @@
     "district": "Rockingham 15",
     "towns": "Hampstead",
     "y2026": 0,
-    "y2027": 1,
+    "y2027": 2,
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10692"
   },
   {
@@ -3348,7 +3426,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 4,
-    "y2027": null,
+    "y2027": 0,
     "district": "Merrimack 10",
     "towns": "Dunbarton, Hooksett",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=791"
@@ -3376,7 +3454,7 @@
     "district": "Senate District 4",
     "towns": "Barrington, Dover, Rollinsford, and Somersworth",
     "y2026": 20,
-    "y2027": 1,
+    "y2027": 33,
     "pageUrl": "https://gc.nh.gov/senate/members/webpages/district04.aspx"
   },
   {
@@ -3387,7 +3465,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 1,
-    "y2027": 2,
+    "y2027": 4,
     "district": "Cheshire 5",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=531"
@@ -3406,6 +3484,19 @@
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=11252"
   },
   {
+    "id": "422",
+    "last": "Weyler",
+    "first": "Kenneth",
+    "honor": "Rep.",
+    "party": "R",
+    "chamber": "House",
+    "district": "Rockingham 14",
+    "towns": "East Kingston, Kingston",
+    "y2026": 1,
+    "y2027": 5,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=422"
+  },
+  {
     "id": "10813",
     "last": "Wheeler",
     "first": "Jonah",
@@ -3413,7 +3504,7 @@
     "party": "D",
     "chamber": "House",
     "y2026": 2,
-    "y2027": 4,
+    "y2027": 9,
     "district": "Hillsborough 33",
     "towns": "Peterborough",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10813"
@@ -3426,7 +3517,7 @@
     "party": "R",
     "chamber": "House",
     "y2026": 2,
-    "y2027": null,
+    "y2027": 5,
     "district": "Merrimack 13",
     "towns": "Chichester, Pittsfield",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10678"

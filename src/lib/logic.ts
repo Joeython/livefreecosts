@@ -15,6 +15,7 @@ export const OUTCOME_LABEL: Record<Outcome, string> = {
   "interim-study": "interim study",
   unconfirmed: "unconfirmed",
   "lsr-filed": "LSR filed",
+  withdrawn: "withdrawn",
   other: "other",
 };
 export const BILL_STATUS_LABEL: Record<BillStatus, string> = {
@@ -64,7 +65,7 @@ export function critBucket(f: Flag): "tax" | "reg" | "both" {
   return r ? "reg" : "tax";
 }
 
-const OUTCOME_ORDER: Outcome[] = ["killed", "signed", "override", "vetoed", "interim-study", "unconfirmed", "lsr-filed", "other"];
+const OUTCOME_ORDER: Outcome[] = ["killed", "signed", "override", "vetoed", "interim-study", "unconfirmed", "lsr-filed", "withdrawn", "other"];
 
 export function tallyOutcomes(flags: Flag[]): string {
   const parts = OUTCOME_ORDER.map((o) => {

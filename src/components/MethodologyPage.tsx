@@ -1,4 +1,6 @@
-import { SITE } from "../config";
+import { CURRENT_SESSION, SITE } from "../config";
+import { FLAGS } from "../data";
+import { defaultViewSentence, sessionsCoveredText } from "../lib/sessionFilter";
 import { href } from "../lib/router";
 
 const TOC: [string, string][] = [
@@ -181,8 +183,9 @@ export default function MethodologyPage() {
         <li>
           The denominator Y in "X of Y bills filed as prime sponsor flagged" is the official count of House and Senate
           bills (HB and SB) that person filed as prime sponsor in that session. For 2026, Y comes from the General Court
-          dynamic data dump (LsrsOnly.txt) fetched Dec 6, 2026. For 2027, Y is the count of LSRs filed as prime sponsor on
-          the official LSR search, as of Dec 6, 2026. Constitutional amendments and resolutions are not included in Y. If
+          dynamic data dump (LsrsOnly.txt) fetched Dec 6, 2026. For 2027, Y is the count of House and Senate LSRs (HB and SB)
+          filed as prime sponsor on the official LSR search, including withdrawn LSRs, as of Dec 10, 2026. It is shown only
+          for current members. Constitutional amendments and resolutions are not included in Y. If
           Y cannot be verified it is shown as "n/a" and never estimated.
         </li>
         <li>
@@ -201,7 +204,7 @@ export default function MethodologyPage() {
         <li>
           {SITE.unscreenedNote} Legislators added in screening runs 2 and 3 have
           their 2026 Y counted from the official sponsor and LSR dumps (prime sponsor, HB and SB only). Their 2027 Y is shown
-          as n/a unless a matching prime-sponsor LSR was found. Towns for some cosponsors are not yet recorded; their official
+          as n/a when they are not a current member on the official LSR search. Towns for some cosponsors are not yet recorded; their official
           member page is linked. A few sponsors on the official sponsor list are missing from the legislator roster dump;
           their party is shown as "not listed in roster".
         </li>
@@ -217,16 +220,20 @@ export default function MethodologyPage() {
         </li>
         <li>Bill text and LBA fiscal notes from the official bill text page for each 2026 bill.</li>
         <li>
-          2027 LSR titles from{" "}
-          <a href="https://gc.nh.gov/lsr_search/" target="_blank" rel="noreferrer">
-            gc.nh.gov/lsr_search
+          2027 LSR titles and prime sponsors from the official list of all bill requests,{" "}
+          <a href="https://gc.nh.gov/lsr_search/LSR_Results.aspx" target="_blank" rel="noreferrer">
+            gc.nh.gov/lsr_search/LSR_Results.aspx
           </a>{" "}
-          (172 LSRs listed on Dec 6, 2026; bill text not yet released).
+          (1,225 LSRs listed on Dec 10, 2026; bill text not yet released), and the{" "}
+          <a href="https://gc.nh.gov/lsr_search/lsr_results.aspx?i=1" target="_blank" rel="noreferrer">
+            Withdrawn LSRs
+          </a>{" "}
+          page (175 on Dec 10, 2026).
         </li>
         <li>
           Member pages (Towns Represented) and Senate district pages, used for towns, party, and district.
         </li>
-        <li>Session covered: 2026 bills (verified), plus 2027 LSRs (provisional, title only).</li>
+        <li>Session covered: {sessionsCoveredText(FLAGS)}.</li>
         <li>Map boundaries: U.S. Census Bureau TIGER/Line 2024 county subdivisions (public domain).</li>
       </ul>
 
@@ -261,8 +268,7 @@ export default function MethodologyPage() {
         <li>It does not say the policy is good or bad. Some flagged bills also cut another tax; the popup shows both.</li>
         <li>
           The map's status filters (Active, Signed into law, Failed / Killed) and the "Show historical" toggle exist only to
-          help people navigate. A bill is flagged for what it would do, whether or not it passed. By default the map shows
-          2026 bills that are active or signed into law; failed bills and 2027 LSRs are hidden until selected. Legislator
+          help people navigate. A bill is flagged for what it would do, whether or not it passed. {defaultViewSentence(FLAGS, CURRENT_SESSION)} Legislator
           records always show the full history with outcomes.
         </li>
       </ul>
@@ -273,6 +279,29 @@ export default function MethodologyPage() {
         January to June.
       </p>
       <div className="changelog">
+        <div className="cl-date mono">Dec 10, 2026 · v0.3 · 2027 LSR scan and 2027 default view</div>
+        <ul>
+          <li>
+            Screened all 1,225 2027 LSRs on the official list of bill requests (gc.nh.gov/lsr_search/LSR_Results.aspx) by
+            title and prime sponsor, statewide, under the same test and the Dec 7 rules. 80 LSRs whose titles clearly meet
+            the test were added as provisional, title-only flags (hollow dashed markers); each quotes its title and links
+            the official list. 150 are held unflagged as judgment calls, including 25 whose prime sponsor&rsquo;s party or
+            town cannot yet be verified on gc.nh.gov.
+          </li>
+          <li>
+            Correction: the two 2027 LSRs on the map since Dec 6 (2027-0047 and 2027-0181) came from the official Withdrawn
+            LSRs page. They are now marked Failed (withdrawn) and hidden unless &ldquo;Show historical&rdquo; is on. 2027
+            denominators in the legislator records were recounted from the current lists (HB and SB LSRs filed as prime
+            sponsor, including withdrawn ones).
+          </li>
+          <li>
+            The default map view is now the current session, 2027: LSRs (and later numbered bills) that are Active or Signed
+            into law. 2026 bills that are Active or Signed into law are one click away under &ldquo;2026 bills (prior
+            session)&rdquo;; clicking that chip again returns to 2027. Failed, killed and withdrawn items, and older
+            sessions, stay behind &ldquo;Show historical&rdquo;. Live counts update with every filter. Legislator records
+            are unfiltered and include the new LSRs.
+          </li>
+        </ul>
         <div className="cl-date mono">Dec 8, 2026 · v0.3 · status and session filter</div>
         <ul>
           <li>

@@ -2,7 +2,8 @@ import { useCallback, useEffect, useState } from "react";
 import type { BillStatus } from "../types";
 import { CURRENT_SESSION } from "../config";
 import { FLAGS } from "../data";
-import { buildSessionChips, sessionMatches, validMapSessions } from "./sessionFilter";
+import { buildSessionChips, countShownText, mapVisible, normalizeSessionParam, sessionMatches, validMapSessions } from "./sessionFilter";
+import type { FilterableFlag } from "./sessionFilter";
 import type { MapSession, SessionChip } from "./sessionFilter";
 
 /** Map status/session filter (Dec 8, 2026). The URL query string carries it: ?status=active,signed&session=2026 */
@@ -42,7 +43,7 @@ export function parseFilter(search: string): MapFilterState {
   }
   let session = DEFAULT_FILTER.session;
   const se = q.get("session");
-  if (se !== null && (VALID_SESSIONS as string[]).includes(se)) session = se as MapSession;
+  if (se !== null) session = normalizeSessionParam(se, VALID_SESSIONS, CURRENT_SESSION) ?? session;
   return { statuses, session };
 }
 
@@ -64,6 +65,14 @@ export function toggleHistorical(f: MapFilterState): MapFilterState {
 export function inSession(flagSession: "2026" | "2027", selected: MapSession): boolean {
   return sessionMatches(flagSession, selected, CURRENT_SESSION);
 }
+
+/** Flags shown on the map for a filter (site binds CURRENT_SESSION). */
+export function visibleForFilter<T extends FilterableFlag>(flags: T[], f: MapFilterState, extra: { county?: string; crit?: string } = {}): T[] {
+  return mapVisible(flags, f, CURRENT_SESSION, extra);
+}
+
+export { countShownText };
+
 
 export function useMapFilter(): [MapFilterState, (f: MapFilterState) => void] {
   const [state, setState] = useState<MapFilterState>(() =>

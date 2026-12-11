@@ -3,7 +3,8 @@ import { SITE } from "../config";
 
 const SOURCES: { title: string; site: string; note?: string; to: string }[] = [
   { title: "NH General Court dynamic data files (LSRs, sponsors, docket, legislators)", site: "gc.nh.gov", note: "Fetched Dec 6, 2026", to: "https://gc.nh.gov/dynamicdatadump/" },
-  { title: "2027 LSR search", site: "gc.nh.gov", note: "Fetched Dec 6, 2026", to: "https://gc.nh.gov/lsr_search/" },
+  { title: "2027 LSRs: all bill requests (titles and sponsors)", site: "gc.nh.gov", note: "Fetched Dec 10, 2026", to: "https://gc.nh.gov/lsr_search/LSR_Results.aspx" },
+  { title: "2027 LSRs: withdrawn requests", site: "gc.nh.gov", note: "Fetched Dec 10, 2026", to: "https://gc.nh.gov/lsr_search/lsr_results.aspx?i=1" },
   { title: "HB 1480 bill text and fiscal note (example)", site: "gc.nh.gov", to: "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&id=2051&txtFormat=html" },
   { title: "House roster and member pages (Towns Represented)", site: "gc.nh.gov", to: "https://gc.nh.gov/house/members/" },
   { title: "Senate District 2 page (example)", site: "gc.nh.gov", to: "https://gc.nh.gov/senate/members/webpages/district02.aspx" },
@@ -110,7 +111,21 @@ export default function SourcesPage() {
           reports (02/11/2026) but no floor vote. The marker for <a href={href.flag("HB1533")}>HB 1533</a> is placed at the
           district level because the prime sponsor's member page lists no town.
         </li>
-        <li>The two 2027 LSRs are title only. They will be re-tested when text is released in January 2027.</li>
+        <li>
+          2027 LSRs (Dec 10, 2026): all 1,225 LSR titles on the official list of bill requests were screened by title under
+          the same test and rules. 80 are flagged as provisional (title only). 150 are not flagged and are held as judgment
+          calls: 125 titles that the written rules do not clearly settle (most read &ldquo;relative to&rdquo; and do not say
+          what the bill would do), and 25 titles that would qualify but whose prime sponsor&rsquo;s party or town cannot yet
+          be verified on gc.nh.gov (blank member pages for newly seated members). The rest are not flagged. Each one is in
+          the screening log.
+        </li>
+        <li>
+          LSRs <a href={href.flag("2027-0047")}>2027-0047</a> and <a href={href.flag("2027-0181")}>2027-0181</a>, flagged on
+          Dec 6, 2026, are on the official{" "}
+          <a href="https://gc.nh.gov/lsr_search/lsr_results.aspx?i=1">Withdrawn LSRs</a> page. They stay in the legislator
+          records, now shown as Failed (withdrawn), and appear on the map only with &ldquo;Show historical&rdquo;.
+        </li>
+        <li>Every 2027 LSR is title only. Each will be re-tested when its text is released in January 2027.</li>
       </ul>
     </div>
   );

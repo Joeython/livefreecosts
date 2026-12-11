@@ -20,7 +20,9 @@ import type { BillStatus } from "../types";
 import { href } from "../lib/router";
 import FlagDetail from "./FlagDetail";
 import { Chip, CritTags } from "./ui";
-import { SESSION_CHIPS, inSession } from "../lib/filters";
+import { SESSION_CHIPS, countShownText, inSession, visibleForFilter } from "../lib/filters";
+import { nextSession, provisionalLegend, sessionCountParts, sessionEyebrow } from "../lib/sessionFilter";
+import { CURRENT_SESSION } from "../config";
 
 type GeoFC = FeatureCollection<Geometry, { name: string; county?: string }>;
 type View = "se" | "state";
@@ -100,7 +102,8 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
   const [crit, setCrit] = useState<"all" | Criterion>("all");
   const [filter, setFilter] = useMapFilter();
   const session = filter.session;
-  const setSession = (s: MapSession) => setFilter({ ...filter, session: s });
+  // Clicking the selected chip again (e.g. "2026 bills (prior session)") returns to the current session.
+  const setSession = (s: MapSession) => setFilter({ ...filter, session: nextSession(filter.session, s, CURRENT_SESSION) });
   const [view, setView] = useState<View>("se");
   const [counties, setCounties] = useState<GeoFC | null>(null);
   const [towns, setTowns] = useState<GeoFC | null>(null);
@@ -133,15 +136,8 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
 
   const statuses = filter.statuses;
   const visible = useMemo(
-    () =>
-      FLAGS.filter(
-        (f) =>
-          (county === "All" || f.county === county) &&
-          (crit === "all" || f.criteria.includes(crit)) &&
-          inSession(f.session, session) &&
-          statuses.includes(f.billStatus),
-      ),
-    [county, crit, session, statuses],
+    () => visibleForFilter(FLAGS, filter, { county, crit }),
+    [county, crit, filter],
   );
   // Chip counts: flags with that status in the selected session (all criteria and counties).
   const statusCount = (st: BillStatus) =>
@@ -149,7 +145,7 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
   const toggleStatus = (st: BillStatus) =>
     setFilter({ ...filter, statuses: statuses.includes(st) ? statuses.filter((x) => x !== st) : [...statuses, st] });
   const historical = isHistorical(filter);
-  const countText = `${visible.length} of ${FLAGS.length} flags shown`;
+  const countText = countShownText(visible.length, FLAGS.length);
 
   const byTown = useMemo(() => {
     const m: Record<string, Flag[]> = {};
@@ -193,7 +189,7 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
   return (
     <div className="page">
       <section className="hero">
-        <div className="eyebrow">NEW HAMPSHIRE · 2026 SESSION + 2027 LSRS</div>
+        <div className="eyebrow">{sessionEyebrow(FLAGS)}</div>
         <h1>See what's been filed for your town.</h1>
         <p className="lead">
           Each red flag is a filed bill that creates or raises a tax or fee, or adds a new license, permit, mandate or
@@ -210,8 +206,7 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
         <div className="notice slim" role="note">
           <span className="notice-lead mono">STATUS</span>
           <span>
-            {FLAGS.filter((f) => !f.provisional).length} verified 2026 bills and {FLAGS.filter((f) => f.provisional).length}{" "}
-            provisional 2027 LSRs. {SITE.unscreenedNote}
+            {sessionCountParts(FLAGS).join(" and ")}. {SITE.unscreenedNote}
           </span>
         </div>
       </section>
@@ -239,10 +234,11 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
           </Chip>
         ))}
         <span className="divider" />
-        <span className="filter-label mono" id="status-filter-label">
-          STATUS
-        </span>
-        <span className="chip-group" role="group" aria-labelledby="status-filter-label">
+        {/* Label and chips share one wrapping group so "STATUS" never sits alone on its own row. */}
+        <span className="status-group" role="group" aria-labelledby="status-filter-label">
+          <span className="filter-label mono" id="status-filter-label">
+            STATUS
+          </span>
           {STATUS_ORDER.map((st) => (
             <Chip key={st} active={statuses.includes(st)} onClick={() => toggleStatus(st)}>
               {STATUS_LABEL[st]} <span className="chip-n">{statusCount(st)}</span>
@@ -324,7 +320,7 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
               <span className="red">▶</span> filed bill, text verified
             </span>
             <span>
-              <span className="red">▷</span> 2027 LSR, title only (provisional)
+              <span className="red">▷</span> {provisionalLegend(FLAGS)}
             </span>
             <span>tap a flag · tap a county to filter</span>
             {geoError && <span className="red">Boundary files failed to load.</span>}

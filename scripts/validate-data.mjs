@@ -9,9 +9,11 @@ const errors = [];
 const err = (m) => errors.push(m);
 
 const CRIT = ["tax", "reg"];
-const OUTCOMES = ["killed", "signed", "vetoed", "override", "interim-study", "unconfirmed", "lsr-filed", "other"];
+const OUTCOMES = ["killed", "signed", "vetoed", "override", "interim-study", "unconfirmed", "lsr-filed", "withdrawn", "other"];
 const COUNTIES = ["Belknap", "Carroll", "Cheshire", "Coos", "Grafton", "Hillsborough", "Merrimack", "Rockingham", "Strafford", "Sullivan"];
 const ids = new Set();
+const lsrSeen = new Map();
+const LSR_ID = /^\d{4}-\d{4}$/;
 const pids = new Set(people.map((p) => p.id));
 
 for (const p of people) {
@@ -46,6 +48,25 @@ for (const f of flags) {
     if (!["prime", "co"].includes(s.role)) err(`${at}: sponsor role must be prime or co`);
   }
   if (f.provisional && f.sponsors.some((s) => s.role === "co")) err(`${at}: provisional LSRs list a prime sponsor only`);
+  // LSR id: a provisional LSR's own id is its LSR id; a numbered bill may keep the LSR id it came from.
+  if ("lsr" in f) {
+    if (typeof f.lsr !== "string" || !LSR_ID.test(f.lsr)) err(`${at}: lsr must be an LSR id like "2027-0047"`);
+    else if (f.lsr.slice(0, 4) !== f.session) err(`${at}: lsr ${f.lsr} is not from the ${f.session} session`);
+  }
+  if (f.provisional) {
+    if (!LSR_ID.test(f.id)) err(`${at}: a provisional LSR must use its LSR id (e.g. "2027-0047") as id`);
+    if (!/^LSR /.test(f.num)) err(`${at}: a provisional LSR must have num like "LSR 2027-0047"`);
+  } else {
+    if (!/^(HB|SB|HR|HJR|SJR|HCR|SCR|CACR)\d+$/.test(f.id) && !LSR_ID.test(f.id))
+      err(`${at}: id must be a bill number (e.g. "HB123") or the LSR id it came from (e.g. "2027-0047")`);
+    if (!/^(HB|SB|HR|HJR|SJR|HCR|SCR|CACR) \d+$/.test(f.num))
+      err(`${at}: a verified bill must have num = its official bill number (e.g. "HB 123"), not "${f.num}"`);
+  }
+  const lsrOf = f.lsr ?? (LSR_ID.test(f.id) ? f.id : null);
+  if (lsrOf) {
+    if (lsrSeen.has(lsrOf)) err(`${at}: LSR id ${lsrOf} is already used by ${lsrSeen.get(lsrOf)}`);
+    lsrSeen.set(lsrOf, f.id);
+  }
 }
 for (const p of people)
   if (!flags.some((f) => f.sponsors.some((s) => s.id === p.id))) console.warn(`note: legislator ${p.id} (${p.last}) is on no flag`);

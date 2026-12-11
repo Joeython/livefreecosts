@@ -5,7 +5,7 @@ export type Role = "prime" | "co";
 export type Session = "2026" | "2027";
 export type SessionFilter = "all" | Session;
 export type BillStatus = "active" | "signed" | "failed";
-export type Outcome = "killed" | "signed" | "vetoed" | "override" | "interim-study" | "unconfirmed" | "lsr-filed" | "other";
+export type Outcome = "killed" | "signed" | "vetoed" | "override" | "interim-study" | "unconfirmed" | "lsr-filed" | "withdrawn" | "other";
 
 export interface Evidence {
   /** Verbatim quote from bill text, fiscal note, or LSR title. */
@@ -25,6 +25,11 @@ export interface Flag {
   session: Session;
   provisional: boolean;
   num: string;
+  /**
+   * Optional LSR id (e.g. "2027-0047") kept on a bill that started as an LSR and later got an official
+   * bill number. The flag's `id` stays the LSR id so links keep working. See SCHEMA.md.
+   */
+  lsr?: string;
   title: string;
   town: string;
   county: string;

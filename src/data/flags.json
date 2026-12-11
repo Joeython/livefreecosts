@@ -328,12 +328,12 @@
       }
     ],
     "fiscal": "No text or fiscal note released yet.",
-    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 6, 2026",
-    "outcome": "lsr-filed",
-    "billStatus": "active",
-    "statusNote": "2027 LSR, pre-filing",
-    "textUrl": "https://gc.nh.gov/lsr_search/",
-    "statusUrl": "https://gc.nh.gov/lsr_search/"
+    "status": "Withdrawn LSR: listed on the official \"Withdrawn LSRs\" page (gc.nh.gov), checked Dec 10, 2026",
+    "outcome": "withdrawn",
+    "billStatus": "failed",
+    "statusNote": "2027 LSR, withdrawn",
+    "textUrl": "https://gc.nh.gov/lsr_search/lsr_results.aspx?i=1",
+    "statusUrl": "https://gc.nh.gov/lsr_search/lsr_results.aspx?i=1"
   },
   {
     "id": "2027-0181",
@@ -359,12 +359,12 @@
       }
     ],
     "fiscal": "No text or fiscal note released yet.",
-    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 6, 2026",
-    "outcome": "lsr-filed",
-    "billStatus": "active",
-    "statusNote": "2027 LSR, pre-filing",
-    "textUrl": "https://gc.nh.gov/lsr_search/",
-    "statusUrl": "https://gc.nh.gov/lsr_search/"
+    "status": "Withdrawn LSR: listed on the official \"Withdrawn LSRs\" page (gc.nh.gov), checked Dec 10, 2026",
+    "outcome": "withdrawn",
+    "billStatus": "failed",
+    "statusNote": "2027 LSR, withdrawn",
+    "textUrl": "https://gc.nh.gov/lsr_search/lsr_results.aspx?i=1",
+    "statusUrl": "https://gc.nh.gov/lsr_search/lsr_results.aspx?i=1"
   },
   {
     "id": "HB1838",
@@ -7920,5 +7920,2486 @@
     "textUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&id=2021&txtFormat=html",
     "statusUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=2812&sy=2026&txtsessionyear=2026",
     "note": "New disclosure duty on businesses using AI; the chapter also bars AI uses intended to discriminate, for social scoring, or to manipulate."
+  },
+  {
+    "id": "2027-0240",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0240",
+    "title": "establishing an income tax and establishing a sales tax on certain luxury goods.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "tax"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing an income tax and establishing a sales tax on certain luxury goods.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0674",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0674",
+    "title": "increasing the tobacco tax; repealing directives requiring the department of health and human services to seek federal approval to impose increased pharmacy copayments and monthly premiums under the various state health plans and programs; creating a committee to study excise taxes for nicotine-based vaping products; and appropriating funds to the tobacco use prevention and cessation program.",
+    "town": "Lincoln",
+    "county": "Grafton",
+    "criteria": [
+      "tax"
+    ],
+    "sponsors": [
+      {
+        "id": "9058",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "increasing the tobacco tax; repealing directives requiring the department of health and human services to seek federal approval to impose increased pharmacy copayments and monthly premiums under the various state health plans and programs; creating a committee to study excise taxes for nicotine-based vaping products; and appropriating funds to the tobacco use prevention and cessation program.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0744",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0744",
+    "title": "increasing certain mooring fees and directing such funds to the cyanobacteria mitigation loan and grant fund and the navigation safety fund.",
+    "town": "Wolfeboro",
+    "county": "Carroll",
+    "criteria": [
+      "tax"
+    ],
+    "sponsors": [
+      {
+        "id": "9411",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "increasing certain mooring fees and directing such funds to the cyanobacteria mitigation loan and grant fund and the navigation safety fund.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0923",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0923",
+    "title": "raising the meals and rooms tax rate.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "tax"
+    ],
+    "sponsors": [
+      {
+        "id": "687",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "raising the meals and rooms tax rate.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0926",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0926",
+    "title": "reducing the amount of meals and room taxes operators can retain.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "tax"
+    ],
+    "sponsors": [
+      {
+        "id": "687",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "reducing the amount of meals and room taxes operators can retain.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1141",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1141",
+    "title": "extending the fee required for a new driver's license to apply to additional required replacements of driver's licenses.",
+    "town": "Amherst",
+    "county": "Hillsborough",
+    "criteria": [
+      "tax"
+    ],
+    "sponsors": [
+      {
+        "id": "9905",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "extending the fee required for a new driver's license to apply to additional required replacements of driver's licenses.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1462",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1462",
+    "title": "establishing an assessment on certain second homes and directing the funds to the affordable housing fund.",
+    "town": "Manchester",
+    "county": "Hillsborough",
+    "criteria": [
+      "tax"
+    ],
+    "sponsors": [
+      {
+        "id": "10799",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing an assessment on certain second homes and directing the funds to the affordable housing fund.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1580",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1580",
+    "title": "reestablishing the interest and dividends tax.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "tax"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "reestablishing the interest and dividends tax.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1581",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1581",
+    "title": "creating an additional property tax for certain unoccupied properties and creating a housing transfer tax exemption for certain low- and moderate-income home buyers.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "tax"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "creating an additional property tax for certain unoccupied properties and creating a housing transfer tax exemption for certain low- and moderate-income home buyers.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0002",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0002",
+    "title": "establishing a temporary moratorium on data centers.",
+    "town": "Lebanon",
+    "county": "Grafton",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10769",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing a temporary moratorium on data centers.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0026",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0026",
+    "title": "prohibiting the sale of meat and eggs grown in laboratories.",
+    "town": "Barnstead",
+    "county": "Belknap",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8274",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the sale of meat and eggs grown in laboratories.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0060",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0060",
+    "title": "prohibiting commercial activity at any marine facility in Rye Harbor that does not directly support marine activity.",
+    "town": "Kingston",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "422",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting commercial activity at any marine facility in Rye Harbor that does not directly support marine activity.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0065",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0065",
+    "title": "regulating neonicotinoid-treated seeds.",
+    "town": "Wolfeboro",
+    "county": "Carroll",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9411",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "regulating neonicotinoid-treated seeds.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0068",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0068",
+    "title": "relative to limiting corporate entities from purchasing certain residential properties.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "relative to limiting corporate entities from purchasing certain residential properties.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0091",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0091",
+    "title": "relative to the development of data centers and the prohibition of non-disclosure agreements in their proposed development.",
+    "town": "Lebanon",
+    "county": "Grafton",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9063",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "relative to the development of data centers and the prohibition of non-disclosure agreements in their proposed development.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0101",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0101",
+    "title": "establishing a consumer's right to repair certain equipment.",
+    "town": "Exeter",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "904",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing a consumer's right to repair certain equipment.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0106",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0106",
+    "title": "establishing new civil and criminal penalties for unlawful outdoor advertising and defining certain types littering and advertising devices as unlawful outdoor advertising.",
+    "town": "Sunapee",
+    "county": "Sullivan",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10729",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing new civil and criminal penalties for unlawful outdoor advertising and defining certain types littering and advertising devices as unlawful outdoor advertising.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0143",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0143",
+    "title": "prohibiting the hunting of coyote during pup-rearing season.",
+    "town": "Chesterfield",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8479",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the hunting of coyote during pup-rearing season.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0145",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0145",
+    "title": "requiring all flags sold in New Hampshire to be manufactured in the United States.",
+    "town": "Hampstead",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8749",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring all flags sold in New Hampshire to be manufactured in the United States.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0165",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0165",
+    "title": "prohibiting the sale of household appliances equipped with a microphone or listening device without consumer notification.",
+    "town": "Keene",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10749",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the sale of household appliances equipped with a microphone or listening device without consumer notification.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0200",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0200",
+    "title": "regulating the use of stablecoins.",
+    "town": "Rindge",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "414",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "regulating the use of stablecoins.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0237",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0237",
+    "title": "banning breeding of animals whose congenital anatomical features are likely to cause suffering to the animal or its offspring.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "banning breeding of animals whose congenital anatomical features are likely to cause suffering to the animal or its offspring.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0254",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0254",
+    "title": "limiting the game dates available to charities at gaming facilities.",
+    "town": "Hampstead",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "926",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "limiting the game dates available to charities at gaming facilities.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0298",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0298",
+    "title": "classifying kratom as a schedule I controlled drug.",
+    "town": "Sandown",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8745",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "classifying kratom as a schedule I controlled drug.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0345",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0345",
+    "title": "requiring businesses that allow automatic renewal or service offers online to also allow a consumer to terminate that renewal or continuous service online with immediate effect.",
+    "town": "Plaistow",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9293",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring businesses that allow automatic renewal or service offers online to also allow a consumer to terminate that renewal or continuous service online with immediate effect.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0356",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0356",
+    "title": "requiring the reporting of alpha-gal syndrome to the department of health and human services.",
+    "town": "Merrimack",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9093",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring the reporting of alpha-gal syndrome to the department of health and human services.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0357",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0357",
+    "title": "prohibiting intentionally added phthalates in menstrual products and diapers.",
+    "town": "Merrimack",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9093",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting intentionally added phthalates in menstrual products and diapers.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0386",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0386",
+    "title": "requiring unit owners' associations to allow the placement of solar panels on condominium roofs.",
+    "town": "Keene",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "11167",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring unit owners' associations to allow the placement of solar panels on condominium roofs.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0409",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0409",
+    "title": "prohibiting the removal of claws from cats.",
+    "town": "Laconia",
+    "county": "Belknap",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9861",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the removal of claws from cats.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0441",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0441",
+    "title": "directing certain landlords to report timely rental payments to credit bureaus.",
+    "town": "Durham",
+    "county": "Strafford",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10896",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "directing certain landlords to report timely rental payments to credit bureaus.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0450",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0450",
+    "title": "prohibiting the land application of sewage sludge and biosolids containing perfluorooctanoic acid or perfluoroctanesulfonic acid.",
+    "town": "Merrimack",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9093",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the land application of sewage sludge and biosolids containing perfluorooctanoic acid or perfluoroctanesulfonic acid.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0471",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0471",
+    "title": "prohibiting the use of surveillance pricing in most instances.",
+    "town": "Dover",
+    "county": "Strafford",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "11291",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the use of surveillance pricing in most instances.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0474",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0474",
+    "title": "prohibiting landlords from discriminating against prospective tenants holding certain vouchers under the housing choice voucher program.",
+    "town": "Durham",
+    "county": "Strafford",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "579",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting landlords from discriminating against prospective tenants holding certain vouchers under the housing choice voucher program.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0483",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0483",
+    "title": "restricting the sale and use of coal tar-based sealant products containing levels of polycyclic aromatic hydrocarbons.",
+    "town": "Stratham",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10856",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "restricting the sale and use of coal tar-based sealant products containing levels of polycyclic aromatic hydrocarbons.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0485",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0485",
+    "title": "establishing the registration and oversight of builders.",
+    "town": "Keene",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10599",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing the registration and oversight of builders.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0494",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0494",
+    "title": "prohibiting the use or distribution of single-use plastic bags at retail establishments.",
+    "town": "Keene",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10748",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the use or distribution of single-use plastic bags at retail establishments.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0511",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0511",
+    "title": "establishing a consumer right to return used motor vehicles purchased and void purchase and sale agreements for used motor vehicles within both a certain time period and certain amount of mileage used.",
+    "town": "Keene",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10750",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing a consumer right to return used motor vehicles purchased and void purchase and sale agreements for used motor vehicles within both a certain time period and certain amount of mileage used.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0515",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0515",
+    "title": "requiring licensure of outpatient substance use disorder treatment facilities and relative to complaint investigation of treatment facilities by the department of health and human services: office of the ombudsman and making an appropriation therefor.",
+    "town": "Keene",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10750",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring licensure of outpatient substance use disorder treatment facilities and relative to complaint investigation of treatment facilities by the department of health and human services: office of the ombudsman and making an appropriation therefor.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0570",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0570",
+    "title": "banning the owning, storing, purchasing, selling, distributing, manufacturing, or custom production of any firearm ammunition designed and intended to penetrate armor plating or ballistic vests.",
+    "town": "Keene",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10749",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "banning the owning, storing, purchasing, selling, distributing, manufacturing, or custom production of any firearm ammunition designed and intended to penetrate armor plating or ballistic vests.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0572",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0572",
+    "title": "requiring vehicle headlights to be on when windshield wipers are also on.",
+    "town": "Keene",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10749",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring vehicle headlights to be on when windshield wipers are also on.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0595",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0595",
+    "title": "establishing a temporary moratorium on new and expanded commercial marine oyster aquaculture and phasing out floating oyster grow-out gear to strengthen public water access.",
+    "town": "Durham",
+    "county": "Strafford",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "974",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing a temporary moratorium on new and expanded commercial marine oyster aquaculture and phasing out floating oyster grow-out gear to strengthen public water access.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0635",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0635",
+    "title": "establishing requirements for shielding, brightness, color temperature, and operating hours for certain outdoor lighting installations to reduce light pollution and protect the night sky.",
+    "town": "Deerfield",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9272",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing requirements for shielding, brightness, color temperature, and operating hours for certain outdoor lighting installations to reduce light pollution and protect the night sky.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0700",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0700",
+    "title": "requiring Medicare supplemental policies to cover pre-existing conditions.",
+    "town": "Dover",
+    "county": "Strafford",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10900",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring Medicare supplemental policies to cover pre-existing conditions.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0726",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0726",
+    "title": "prohibiting liquor commission licensees from selling, distributing, furnishing, displaying, advertising, manufacturing, possessing, or allowing the consumption of kratom products.",
+    "town": "Lincoln",
+    "county": "Grafton",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9058",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting liquor commission licensees from selling, distributing, furnishing, displaying, advertising, manufacturing, possessing, or allowing the consumption of kratom products.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0765",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0765",
+    "title": "increasing the minimum age for all forms of gambling.",
+    "town": "Ashland",
+    "county": "Grafton",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9059",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "increasing the minimum age for all forms of gambling.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "note": "Map marker is placed at the first town listed for the prime sponsor's district (Ashland); the address on the member page is not in the district list."
+  },
+  {
+    "id": "2027-0767",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0767",
+    "title": "preventing vape products from being marketed towards minors.",
+    "town": "Nashua",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "11194",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "preventing vape products from being marketed towards minors.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0798",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0798",
+    "title": "establishing electric vehicle charging infrastructure standards within the state building code and local enforcement.",
+    "town": "Marlborough",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9874",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing electric vehicle charging infrastructure standards within the state building code and local enforcement.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0803",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0803",
+    "title": "prohibiting and creating penalities for the use or distribution of single-use plastic bags at retail establishments.",
+    "town": "Marlborough",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9874",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting and creating penalities for the use or distribution of single-use plastic bags at retail establishments.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0835",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0835",
+    "title": "establishing an organic waste diversion framework, creating the organic and food waste diversion subcommittee, and regulating the sale of products labeled as compostable.",
+    "town": "Marlborough",
+    "county": "Cheshire",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9874",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing an organic waste diversion framework, creating the organic and food waste diversion subcommittee, and regulating the sale of products labeled as compostable.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0945",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0945",
+    "title": "prohibiting the intentional addition of per- and polyfluoroalkyl substances in firefighting personal protective equipment.",
+    "town": "Lebanon",
+    "county": "Grafton",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "9839",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the intentional addition of per- and polyfluoroalkyl substances in firefighting personal protective equipment.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0946",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0946",
+    "title": "restricting certain uses of artifical intelligence relative to the collection of consumer personal data.",
+    "town": "New London",
+    "county": "Merrimack",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10832",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "restricting certain uses of artifical intelligence relative to the collection of consumer personal data.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0949",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0949",
+    "title": "requiring the disclosure of the use of artificial intelligence in the conduct of any trade or commerce.",
+    "town": "New London",
+    "county": "Merrimack",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10832",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring the disclosure of the use of artificial intelligence in the conduct of any trade or commerce.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0982",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0982",
+    "title": "establishing the paint product stewardship program.",
+    "town": "New London",
+    "county": "Merrimack",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "700",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing the paint product stewardship program.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1007",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1007",
+    "title": "establishing host community agreements and regional impact review for covered large electric load facilities.",
+    "town": "Amherst",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "11212",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing host community agreements and regional impact review for covered large electric load facilities.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1147",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1147",
+    "title": "relative to the use of electric mobility devices and increasing safety requirements for the use of electric bicycles by persons under the age of 18.",
+    "town": "Manchester",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "11463",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "relative to the use of electric mobility devices and increasing safety requirements for the use of electric bicycles by persons under the age of 18.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1157",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1157",
+    "title": "establishing a statewide battery stewardship program.",
+    "town": "New London",
+    "county": "Merrimack",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "700",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing a statewide battery stewardship program.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1200",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1200",
+    "title": "creating a duty to report animal abuse.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "creating a duty to report animal abuse.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1207",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1207",
+    "title": "prohibiting the production and sale of foie gras.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the production and sale of foie gras.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1228",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1228",
+    "title": "requiring education on child abuse and neglect for certain health care providers as a condition for licensure.",
+    "town": "Nashua",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10779",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring education on child abuse and neglect for certain health care providers as a condition for licensure.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1229",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1229",
+    "title": "prohibiting payment of subminimum wages.",
+    "town": "Concord",
+    "county": "Merrimack",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8858",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting payment of subminimum wages.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1231",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1231",
+    "title": "establishing licenses for veterinary technicians.",
+    "town": "Derry",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10691",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing licenses for veterinary technicians.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1243",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1243",
+    "title": "requiring EKG screening for high school student athletes in New Hampshire.",
+    "town": "Nashua",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "679",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring EKG screening for high school student athletes in New Hampshire.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1250",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1250",
+    "title": "requiring health insurance carriers to provide notice of the use of artificial intelligence in making health care coverage decisions.",
+    "town": "Stratham",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10857",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring health insurance carriers to provide notice of the use of artificial intelligence in making health care coverage decisions.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1251",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1251",
+    "title": "establishing reporting requirements for septage haulers and related fees.",
+    "town": "Freedom",
+    "county": "Carroll",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "11459",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing reporting requirements for septage haulers and related fees.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1277",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1277",
+    "title": "creating a bypass mechanism for health insurer step therapy protocols when medically necessary.",
+    "town": "Gilmanton",
+    "county": "Belknap",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10574",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "creating a bypass mechanism for health insurer step therapy protocols when medically necessary.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1345",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1345",
+    "title": "requiring applicants for games of chance facilities licensees and game operator employer licenses to enter into host community agreements with municipalities.",
+    "town": "Nashua",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10782",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring applicants for games of chance facilities licensees and game operator employer licenses to enter into host community agreements with municipalities.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1371",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1371",
+    "title": "relative to prohibiting corporations from purchasing single-family homes for a certain amount of time.",
+    "town": "Manchester",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10799",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "relative to prohibiting corporations from purchasing single-family homes for a certain amount of time.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1388",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1388",
+    "title": "classifying cable and internet services as protected utilities and making a business' failure to provide efficient, safe, and reliable services and customer service an unlawful act.",
+    "town": "Stratham",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10857",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "classifying cable and internet services as protected utilities and making a business' failure to provide efficient, safe, and reliable services and customer service an unlawful act.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1441",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1441",
+    "title": "requiring paid medical and family leave for public and private sectors.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring paid medical and family leave for public and private sectors.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1449",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1449",
+    "title": "prohibiting the use of credit history in certain employment decisions.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the use of credit history in certain employment decisions.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1453",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1453",
+    "title": "creating a public county registry of the monthly rent charged by landlords.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "creating a public county registry of the monthly rent charged by landlords.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1454",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1454",
+    "title": "requiring lobbyists to identify themselves in any conversation with any legislator as well as any public speaking event if it relates to potential legislation.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring lobbyists to identify themselves in any conversation with any legislator as well as any public speaking event if it relates to potential legislation.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1496",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1496",
+    "title": "prohibiting employers from using artificial intelligence to obtain union organization information.",
+    "town": "Lebanon",
+    "county": "Grafton",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "10769",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting employers from using artificial intelligence to obtain union organization information.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1521",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1521",
+    "title": "requiring bodily injury liability coverage for drivers in New Hampshire.",
+    "town": "Nashua",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "679",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring bodily injury liability coverage for drivers in New Hampshire.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1522",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1522",
+    "title": "requiring drivers to carry motor vehicle insurance.",
+    "town": "Nashua",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "679",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring drivers to carry motor vehicle insurance.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1524",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1524",
+    "title": "requiring continuation of health insurance for patients with serious or terminal illness who elect to participate in clinical trials.",
+    "town": "Nashua",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "679",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring continuation of health insurance for patients with serious or terminal illness who elect to participate in clinical trials.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1525",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1525",
+    "title": "requiring health insurance coverage for rapid genome sequencing and related genomic care and realtive to continuity of family health coverage.",
+    "town": "Nashua",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "679",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring health insurance coverage for rapid genome sequencing and related genomic care and realtive to continuity of family health coverage.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1562",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1562",
+    "title": "establishing biennial inspections for motor vehicles, absent certain exceptions.",
+    "town": "Nashua",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "11192",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing biennial inspections for motor vehicles, absent certain exceptions.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1583",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1583",
+    "title": "relative to a moratorium on state use of artificial intelligence and a prohibition on the construction of data centers.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "relative to a moratorium on state use of artificial intelligence and a prohibition on the construction of data centers.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1589",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1589",
+    "title": "prohibiting any public or private actor from being able to collect certain personally identifiable information without first obtaining an individual's written informed consent.",
+    "town": "Newmarket",
+    "county": "Rockingham",
+    "criteria": [
+      "reg"
+    ],
+    "sponsors": [
+      {
+        "id": "8613",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting any public or private actor from being able to collect certain personally identifiable information without first obtaining an individual's written informed consent.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
   }
 ]

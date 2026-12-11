@@ -180,21 +180,43 @@ remove them from `legislators.json`. Record the removal in the changelog.
 The map's default session comes from one constant in `src/config.ts`:
 
 ```ts
-export const CURRENT_SESSION: "2026" | "2027" = "2026";
+export const CURRENT_SESSION: "2026" | "2027" = "2027";
 ```
 
-To switch the default to 2027, change `"2026"` to `"2027"` on that line and rebuild. Nothing else needs editing:
+Since Dec 10, 2026 the current session is 2027. To move it again, change the value on that line and rebuild. Nothing else needs editing:
 
-- The default map view becomes 2027 items that are Active or Signed into law.
+- The default map view is current-session items that are Active or Signed into law (now: 2027 LSRs).
 - The session chips are generated from `CURRENT_SESSION` and the sessions in `flags.json`:
-  - `<CURRENT_SESSION> bills (current)` is the default.
-  - `Prior sessions` groups every earlier session. It appears once an earlier session exists, and "Show historical (prior sessions + failed)" also turns it on, because that toggle switches the session choice to All sessions.
+  - `<CURRENT_SESSION> LSRs (current)` / `bills + LSRs (current)` / `bills (current)` is the default, worded from the data.
+  - With one earlier session, its chip is named for it, e.g. `2026 bills (prior session)`; it shows that session's Active and Signed bills only. With several earlier sessions the chip is `Prior sessions`. Clicking the selected chip again returns to the current session.
+  - "Show historical (prior sessions + failed)" switches the session choice to All sessions and adds Failed / Killed (including withdrawn LSRs).
   - Later sessions keep their own chip, e.g. `2027 LSRs (provisional)`.
-- The URL default follows too. A link with `?session=2026` still opens 2026 bills; once 2027 is current, those are prior-session bills.
+- The URL keeps working: `?session=2027`, `?session=prior`, `?session=all`. Old shared links with `?session=2026` open the `2026 bills (prior session)` chip.
 
 `npm run validate-data` runs `scripts/test-session-filter.mjs`, which checks this logic with `CURRENT_SESSION` set to 2026 and to 2027.
 
 The Page (prototype) has the same constant at the top of its source (`const CURRENT_SESSION`).
+
+Display text that names sessions is also derived from the data, so it follows the flip without edits:
+
+- The map eyebrow (`NEW HAMPSHIRE · 2026 SESSION + 2027 LSRS`) and the hero count line (e.g. `155 verified 2026 bills and 80 provisional 2027 LSRs (plus 2 withdrawn)`) come from `sessionEyebrow()` and `sessionCountParts()` in `src/lib/sessionFilter.ts`. They group flags by their `session` and by `provisional`.
+- The map legend for the hollow marker, the Flagged bills page intro and session column, and the "includes a provisional … LSR" notes on the legislator records use the same helpers.
+- The Methodology sentence about the default view uses `defaultViewSentence(FLAGS, CURRENT_SESSION)`.
+- Dated changelog entries and the screening-status note are records of what happened and are not changed by the flip.
+
+## When an LSR gets a bill number
+
+A 2027 LSR can later get an official bill number (HB/SB) and public text. Update only its entry in `src/data/flags.json`. No code change is needed, and it then draws as a solid, verified flag instead of the hollow dashed one, because the marker style depends only on `provisional`.
+
+1. Find the flag by its LSR id, e.g. `"id": "2027-0047"`.
+2. **Keep `id` unchanged** (the LSR id). Links such as `#/flag/2027-0047` keep working.
+3. Add `"lsr"` with the same LSR id, e.g. `"lsr": "2027-0047"`. The flag detail and the Flagged bills table then show "was LSR 2027-0047" beside the bill number.
+4. Set `"num"` to the official bill number, e.g. `"HB 612"`.
+5. Set `"provisional": false` once the official bill text is public and the quote has been checked against it.
+6. Update `title` if the official bill title differs, `evidence` (quote from the official text, with its section), `textUrl` and `statusUrl` (official bill text and status pages), `fiscal`, `status` (latest docket action) and `outcome` / `billStatus`. Remove the `statusNote` `"2027 LSR, pre-filing"` if it no longer applies. Add cosponsors only if the official bill page lists them.
+7. Run `npm run check`.
+
+`validate-data` checks this: `lsr` must look like `2027-0047` and match `session`; a provisional flag must use its LSR id as `id` and `num` = `"LSR …"`; a verified flag must have `num` = an official bill number (`"HB 612"`), and its `id` may be the bill number or the LSR id it came from; one LSR id cannot be used by two flags.
 
 ## Project layout
 
@@ -204,7 +226,7 @@ public/
   data/nh-towns.geojson      NH towns and cities (Census TIGER/Line 2024 county subdivisions)
   _redirects, .nojekyll      static-host helpers
 src/
-  data/flags.json            the flags (157: 155 verified 2026 bills, 2 provisional 2027 LSRs)
+  data/flags.json            the flags (237: 155 verified 2026 bills, 82 provisional 2027 LSRs, 2 of them withdrawn)
   data/legislators.json      47 legislators on those flags
   data/towns.json            marker points for flagged towns
   data/SCHEMA.md             field-by-field schema
@@ -253,7 +275,7 @@ shapes were simplified (tolerance 0.0015°), counties were dissolved from towns 
 - [x] **Re-check the 466 2026 bills ruled out by title only** against the official bill text, and re-sort the 64 judgment calls under the Dec 7, 2026 decision rules (done Dec 7, 2026: 19 + 38 new flags; 15 bills unresolved and listed on the Sources page, not flagged).
 - [x] **Re-check the 113 bills read in earlier runs that contain ban-type lines** against decision rule 2 (Dec 7, 2026), so every bill is held to the same test (done Dec 7, 2026, run 5: 40 now flagged, 73 not flagged).
 - [ ] **Decide the 15 unresolved bills** listed on the Sources page (owner decision; each has a quote and a read).
-- [ ] **January 2027: re-check the 2027 LSRs** once text is released. Re-test LSR 2027-0047 and 2027-0181 against the full text, set `provisional: false` or remove them, and refresh the `y2027` denominators
+- [ ] **January 2027: re-check the 2027 LSRs** once text is released. Re-test every provisional 2027 LSR (80 active; 2027-0047 and 2027-0181 are withdrawn) against the full text, set `provisional: false` or remove them, re-check the 150 judgment-call LSRs in the screening log (25 wait only on sponsor verification), and refresh the `y2027` denominators
 - [ ] HB 1708 final disposition confirmed (currently "unconfirmed")
 - [ ] HB 1594 decision (held back: prior EV fee not confirmed)
 - [ ] Second-reviewer pass on every flag (methodology checklist above)

@@ -3,6 +3,8 @@ import type { SessionFilter } from "../types";
 import { buildRecords, critSummary } from "../lib/logic";
 import type { SortKey } from "../lib/logic";
 import { href } from "../lib/router";
+import { provisionalPhrase } from "../lib/sessionFilter";
+import { FLAGS } from "../data";
 import { SITE } from "../config";
 import { Chip, PartialNotice, SessionChips } from "./ui";
 
@@ -54,8 +56,8 @@ export default function RecordsPage() {
       </div>
       {session === "2027" && (
         <p className="small dim">
-          2027 denominators are LSRs filed as prime sponsor, as listed on the official LSR search on Dec 6, 2026. Bill
-          text is not yet public; these flags are provisional.
+          2027 denominators are House and Senate LSRs (HB and SB) filed as prime sponsor, as listed on the official LSR
+          search and its Withdrawn LSRs page on Dec 10, 2026. Bill text is not yet public; these flags are provisional.
         </p>
       )}
       <div className="table-wrap">
@@ -96,7 +98,7 @@ export default function RecordsPage() {
         </table>
       </div>
       <p className="small dim">
-        * Includes a provisional 2027 LSR (title only). Default order: prime-sponsor flags (high to low), then cosponsor flags (high to low), then last name A to Z; click a column to sort by it instead. This order is not a ranking. Prime-sponsor flags are
+        * Includes {provisionalPhrase(FLAGS)} (title only). Default order: prime-sponsor flags (high to low), then cosponsor flags (high to low), then last name A to Z; click a column to sort by it instead. This order is not a ranking. Prime-sponsor flags are
         the headline count. Cosponsors are included only when the official bill page lists them. 2026 denominators count
         House and Senate bills (HB and SB) filed as prime sponsor in the official General Court data dump fetched Dec 6,
         2026. Constitutional amendments and resolutions are excluded from Y. "n/a" means the denominator could not be
