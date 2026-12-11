@@ -21,7 +21,7 @@ import { href } from "../lib/router";
 import FlagDetail from "./FlagDetail";
 import { Chip, CritTags } from "./ui";
 import { SESSION_CHIPS, countShownText, inSession, visibleForFilter } from "../lib/filters";
-import { nextSession, provisionalLegend, sessionEyebrow } from "../lib/sessionFilter";
+import { nextSession, provisionalLegend } from "../lib/sessionFilter";
 import { CURRENT_SESSION } from "../config";
 
 type GeoFC = FeatureCollection<Geometry, { name: string; county?: string }>;
@@ -189,8 +189,6 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
   return (
     <div className="page">
       <section className="hero">
-        <div className="eyebrow">{sessionEyebrow(FLAGS)}</div>
-        <h1>See what's been filed for your town.</h1>
         <p className="lead">
           Each red flag is a filed bill that creates or raises a tax or fee, or adds a new license, permit, mandate or
           reporting requirement. One written test, applied to every sponsor in every party. Every flag links to the official record.
