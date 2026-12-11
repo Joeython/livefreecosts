@@ -1,6 +1,6 @@
 import { CURRENT_SESSION, SITE } from "../config";
 import { FLAGS } from "../data";
-import { defaultViewSentence, sessionsCoveredText } from "../lib/sessionFilter";
+import { defaultViewSentence, sessionCountParts, sessionsCoveredText } from "../lib/sessionFilter";
 import { href } from "../lib/router";
 
 const TOC: [string, string][] = [
@@ -43,6 +43,13 @@ export default function MethodologyPage() {
           </a>
         ))}
       </nav>
+      {/* Status box, moved here from the map page hero (Dec 10, 2026) so the map sits right under the hero on mobile. */}
+      <div className="notice slim" role="note">
+        <span className="notice-lead mono">STATUS</span>
+        <span>
+          {sessionCountParts(FLAGS).join(" and ")}. {SITE.unscreenedNote}
+        </span>
+      </div>
 
       <H id="test">The flag test</H>
       <ol>
@@ -424,7 +431,7 @@ export default function MethodologyPage() {
 
       <H id="corrections">Request a correction</H>
       <p>
-        Email <span className="mono">{SITE.correctionsEmail}</span> <span className="placeholder">placeholder</span>.
+        Email <span className="mono">{SITE.correctionsEmail}</span>.
         Include the bill number, what is wrong, and a link to the official source. Corrections are acknowledged within 2
         business days and logged in the changelog with the date and the change.
       </p>

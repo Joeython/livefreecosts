@@ -13,7 +13,7 @@ export const SITE = {
   lastUpdated: "Tuesday, Dec 10, 2026 (ET)",
   methodologyVersion: "v0.3",
   // PLACEHOLDER: set a real, monitored inbox before launch.
-  correctionsEmail: "corrections@livefreescosts.com",
+  correctionsEmail: "corrections@livefreecosts.com",
   // PLACEHOLDER: the "Paid for by" line must be reviewed before launch.
   paidForBy: "Informational site — not paid political advertising.",
   // PLACEHOLDER: disclaimer text must be reviewed before launch.

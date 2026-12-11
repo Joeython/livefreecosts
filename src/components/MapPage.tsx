@@ -4,7 +4,7 @@ import { GeoJSON, MapContainer, Marker, Popup, TileLayer, useMap } from "react-l
 import L from "leaflet";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import { FLAGS, TOWN_POINTS } from "../data";
-import { GEO_ATTRIBUTION, SITE, TILES, VIEW_SE_NH, VIEW_STATEWIDE } from "../config";
+import { GEO_ATTRIBUTION, TILES, VIEW_SE_NH, VIEW_STATEWIDE } from "../config";
 import type { Criterion, Flag } from "../types";
 import type { MapSession } from "../lib/sessionFilter";
 import { CRIT_LABEL, flagById, primeOf, shortNameParty } from "../lib/logic";
@@ -21,7 +21,7 @@ import { href } from "../lib/router";
 import FlagDetail from "./FlagDetail";
 import { Chip, CritTags } from "./ui";
 import { SESSION_CHIPS, countShownText, inSession, visibleForFilter } from "../lib/filters";
-import { nextSession, provisionalLegend, sessionCountParts, sessionEyebrow } from "../lib/sessionFilter";
+import { nextSession, provisionalLegend, sessionEyebrow } from "../lib/sessionFilter";
 import { CURRENT_SESSION } from "../config";
 
 type GeoFC = FeatureCollection<Geometry, { name: string; county?: string }>;
@@ -202,12 +202,6 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
           <a className="btn ghost" href={href.records}>
             Legislator records
           </a>
-        </div>
-        <div className="notice slim" role="note">
-          <span className="notice-lead mono">STATUS</span>
-          <span>
-            {sessionCountParts(FLAGS).join(" and ")}. {SITE.unscreenedNote}
-          </span>
         </div>
       </section>
 

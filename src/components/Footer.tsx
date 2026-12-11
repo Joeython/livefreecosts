@@ -12,7 +12,7 @@ export default function Footer() {
           <a href={href.methodology("corrections")}>Request a correction</a>
         </div>
         <div className="footer-row dim">
-          Corrections: <span className="mono">{SITE.correctionsEmail}</span> <span className="placeholder">placeholder</span>
+          Corrections: <span className="mono">{SITE.correctionsEmail}</span>
         </div>
         <div className="footer-row dim">
           Bill data: New Hampshire General Court (gc.nh.gov). Boundaries: U.S. Census Bureau TIGER/Line 2024 (public domain).
