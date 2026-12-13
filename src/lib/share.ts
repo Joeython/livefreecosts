@@ -1,11 +1,12 @@
-import { href } from "./router";
-
 /** Public site origin used in shared links, so a share from localhost or a preview still points to the live site. */
 export const SHARE_ORIGIN = "https://livefreecosts.com";
 
-/** Canonical card URL, e.g. https://livefreecosts.com/#/flag/2027-0240 */
+/**
+ * Shareable card URL, e.g. https://livefreecosts.com/flag/2027-0240. That static page (built by
+ * scripts/build-og.mjs) carries the flag's link-preview image and sends people on to #/flag/<id>.
+ */
 export function flagShareUrl(id: string): string {
-  return SHARE_ORIGIN + "/" + href.flag(id);
+  return SHARE_ORIGIN + "/flag/" + encodeURIComponent(id);
 }
 
 // X counts any link as 23 characters. With the URL, a space before it and " via @LiveFreeCosts",

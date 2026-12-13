@@ -350,6 +350,16 @@ export default function MethodologyPage() {
         January to June.
       </p>
       <div className="changelog">
+        <div className="cl-date mono">Dec 13, 2026 · link previews for each flag</div>
+        <ul>
+          <li>
+            Each flag now has its own link, livefreecosts.com/flag/ followed by its number (for example
+            livefreecosts.com/flag/2027-0240), that opens its card on the map. When that link is posted on X, Facebook
+            or other sites, the preview shows a picture of the flag&rsquo;s card: its number, title, criteria and prime
+            sponsor. The share buttons and Copy link now use this link. The images are made when the site is built from
+            the same data as the map; no outside image service is used.
+          </li>
+        </ul>
         <div className="cl-date mono">Dec 13, 2026 · share buttons on each flag</div>
         <ul>
           <li>
