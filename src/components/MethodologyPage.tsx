@@ -350,6 +350,14 @@ export default function MethodologyPage() {
         January to June.
       </p>
       <div className="changelog">
+        <div className="cl-date mono">Dec 13, 2026 · statewide map fits New Hampshire more closely</div>
+        <ul>
+          <li>
+            The statewide map now fits New Hampshire more closely, so less of the surrounding area shows around
+            the state when the map opens or when you press &ldquo;Statewide&rdquo;. The flags, counts and filters are
+            unchanged.
+          </li>
+        </ul>
         <div className="cl-date mono">Dec 13, 2026 · map opens statewide</div>
         <ul>
           <li>

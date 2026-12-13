@@ -94,6 +94,9 @@ h1, h2, h3 { letter-spacing: -0.02em; }
 .flag-marker { background: none; border: none; }
 /* Darkens light OSM tiles to match the zinc theme (only when no CARTO key is set). */
 .tiles-darken { filter: invert(1) hue-rotate(180deg) brightness(0.62) contrast(1.15) saturate(0.25); }
+/* Fractional zoom (Dec 13, 2026): scaled tiles can leave thin gaps along tile edges. Overlap each tile by
+   1px and turn off Leaflet's plus-lighter edge blend so the seams do not show. */
+.leaflet-container .leaflet-tile-pane img.leaflet-tile { width: 257px !important; height: 257px !important; mix-blend-mode: normal; }
 .leaflet-container { font-family: var(--sans); background: #0c0c0f; }
 .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--panel); color: var(--text); border: 1px solid var(--border-strong); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6); }
 .leaflet-popup-content-wrapper { border-radius: 12px; }

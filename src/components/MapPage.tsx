@@ -56,6 +56,8 @@ function flagIcon(f: Flag, selected: boolean, i: number, n: number): L.DivIcon {
  * fan, so the fan does not spill off the map at statewide zoom. At or above it the fan is drawn as before.
  */
 const FAN_ZOOM = 10;
+/** Padding (px) around the SE NH and statewide views. Shared by the opening view and the view buttons. */
+const VIEW_PADDING: [number, number] = [8, 8];
 /** Zoom used when a grouped town (or a selected flag) is opened: wide enough that the fan fits. */
 const TOWN_ZOOM = 11;
 
@@ -101,7 +103,8 @@ function MapController(props: {
   const openedFor = useRef<string | null>(null);
 
   useEffect(() => {
-    map.fitBounds(view === "se" ? VIEW_SE_NH : VIEW_STATEWIDE, { padding: [10, 10], animate: false });
+    // Small padding keeps the state as large as possible while leaving room for flags near the edges.
+    map.fitBounds(view === "se" ? VIEW_SE_NH : VIEW_STATEWIDE, { padding: VIEW_PADDING, animate: false });
   }, [map, view]);
 
   useEffect(() => {
@@ -313,6 +316,11 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
             className="map"
             bounds={VIEW_STATEWIDE}
             scrollWheelZoom={false}
+            // Finer zoom steps (Dec 13, 2026) so fitBounds can stop between whole levels and the statewide
+            // view fills the frame with New Hampshire. Buttons and keys still change zoom by 1; pinch zoom
+            // settles in tenths.
+            zoomSnap={0.1}
+            zoomDelta={1}
             minZoom={6}
             maxZoom={13}
             maxBounds={[[41.8, -74.2], [46.2, -69.2]]}
