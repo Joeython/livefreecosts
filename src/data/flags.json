@@ -183,7 +183,8 @@
     "town": "Londonderry",
     "county": "Rockingham",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -229,7 +230,8 @@
     "town": "Salem",
     "county": "Rockingham",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -699,7 +701,8 @@
     "town": "Bath",
     "county": "Grafton",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -1196,7 +1199,8 @@
     "county": "Merrimack",
     "criteria": [
       "tax",
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -2506,7 +2510,8 @@
     "county": "Merrimack",
     "criteria": [
       "tax",
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -3355,7 +3360,8 @@
     "town": "Wakefield",
     "county": "Carroll",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -3602,7 +3608,8 @@
     "town": "Brentwood",
     "county": "Rockingham",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -4319,7 +4326,8 @@
     "town": "Hooksett",
     "county": "Merrimack",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -4779,7 +4787,8 @@
     "town": "Stratham",
     "county": "Rockingham",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -4834,7 +4843,8 @@
     "town": "Hollis",
     "county": "Hillsborough",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -5075,7 +5085,8 @@
     "town": "Bath",
     "county": "Grafton",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -5562,7 +5573,8 @@
     "town": "Dover",
     "county": "Strafford",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -5743,7 +5755,8 @@
     "town": "Durham",
     "county": "Strafford",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -5776,7 +5789,8 @@
     "statusNote": "status unconfirmed",
     "textUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&id=1939&txtFormat=html",
     "statusUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=2731&sy=2026&txtsessionyear=2026",
-    "note": "Rule 2: a ban on residents (the bill also bars public schools from hiring armed guards in some cases)."
+    "note": "Rule 2: a ban on residents (the bill also bars public schools from hiring armed guards in some cases).",
+    "placeNote": "applies only on public school property"
   },
   {
     "id": "HB1291",
@@ -6475,7 +6489,8 @@
     "town": "Exeter",
     "county": "Rockingham",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -6499,7 +6514,8 @@
     "billStatus": "failed",
     "textUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&id=1397&txtFormat=html",
     "statusUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=2198&sy=2026&txtsessionyear=2026",
-    "note": "Rule 2: bans an otherwise lawful activity (smoking) in a state park. Map marker is placed at the first town listed for the prime sponsor's district (Exeter); the roster address is not in the district list."
+    "note": "Rule 2: bans an otherwise lawful activity (smoking) in a state park. Map marker is placed at the first town listed for the prime sponsor's district (Exeter); the roster address is not in the district list.",
+    "placeNote": "applies only in Hampton Beach State Park"
   },
   {
     "id": "SB463",
@@ -6510,7 +6526,8 @@
     "town": "Keene",
     "county": "Cheshire",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -6554,7 +6571,8 @@
     "billStatus": "failed",
     "textUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&id=1445&txtFormat=html",
     "statusUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=2246&sy=2026&txtsessionyear=2026",
-    "note": "Rule 2: a ban on residents (compare HB 1034)."
+    "note": "Rule 2: a ban on residents (compare HB 1034).",
+    "placeNote": "applies only in safe school zones"
   },
   {
     "id": "SB651",
@@ -6726,7 +6744,8 @@
     "town": "New Castle",
     "county": "Rockingham",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -7124,7 +7143,8 @@
     "town": "Bow",
     "county": "Merrimack",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -8457,7 +8477,8 @@
     "town": "Chesterfield",
     "county": "Cheshire",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -8581,7 +8602,8 @@
     "town": "Newmarket",
     "county": "Rockingham",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -8798,7 +8820,8 @@
     "town": "Laconia",
     "county": "Belknap",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -8953,7 +8976,8 @@
     "town": "Stratham",
     "county": "Rockingham",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -9108,7 +9132,8 @@
     "town": "Keene",
     "county": "Cheshire",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -9139,7 +9164,8 @@
     "town": "Keene",
     "county": "Cheshire",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -9294,7 +9320,8 @@
     "town": "Ashland",
     "county": "Grafton",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -9605,7 +9632,8 @@
     "town": "Manchester",
     "county": "Hillsborough",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -9822,7 +9850,8 @@
     "town": "Nashua",
     "county": "Hillsborough",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -10194,7 +10223,8 @@
     "town": "Nashua",
     "county": "Hillsborough",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -10225,7 +10255,8 @@
     "town": "Nashua",
     "county": "Hillsborough",
     "criteria": [
-      "reg"
+      "reg",
+      "restrict"
     ],
     "sponsors": [
       {
@@ -10401,5 +10432,134 @@
     "statusNote": "2027 LSR, pre-filing",
     "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
     "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-0702",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0702",
+    "title": "requiring the confiscation of any out-of-state drivers' licenses or identification cards upon issuance of a New Hampshire driver's license or identification card.",
+    "town": "Dover",
+    "county": "Strafford",
+    "criteria": [
+      "restrict"
+    ],
+    "sponsors": [
+      {
+        "id": "11291",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring the confiscation of any out-of-state drivers' licenses or identification cards upon issuance of a New Hampshire driver's license or identification card.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "note": "Rule: residents must surrender out-of-state licenses or ID cards when they get New Hampshire ones (criterion c)."
+  },
+  {
+    "id": "2027-0819",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0819",
+    "title": "relative to the restoration of emission standard testing in New Hampshire.",
+    "town": "Marlborough",
+    "county": "Cheshire",
+    "criteria": [
+      "restrict"
+    ],
+    "sponsors": [
+      {
+        "id": "9874",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "relative to the restoration of emission standard testing in New Hampshire.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "note": "Restores emission testing, a requirement on vehicle owners (criterion c)."
+  },
+  {
+    "id": "2027-1093",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1093",
+    "title": "establishing a dangerous dog registry.",
+    "town": "Gilmanton",
+    "county": "Belknap",
+    "criteria": [
+      "restrict"
+    ],
+    "sponsors": [
+      {
+        "id": "10574",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing a dangerous dog registry.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "note": "Registry of dangerous dogs: owners of listed dogs would register (criterion c; title does not say whether registration is mandatory)."
+  },
+  {
+    "id": "2027-1197",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1197",
+    "title": "prohibiting the use of scented products in public areas of state buildings.",
+    "town": "Peterborough",
+    "county": "Hillsborough",
+    "criteria": [
+      "restrict"
+    ],
+    "sponsors": [
+      {
+        "id": "10813",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the use of scented products in public areas of state buildings.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "note": "Bans a product in public areas of state buildings (criterion c).",
+    "placeNote": "applies only in public areas of state buildings"
   }
 ]

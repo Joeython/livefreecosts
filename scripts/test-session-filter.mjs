@@ -160,6 +160,8 @@ console.log(`✓ session filter logic: CURRENT_SESSION in config = ${configured}
   // Criteria / county narrowing still applies on top of the session filter.
   const taxOnly = mapVisible(flags, def, C, { crit: "tax" });
   check(taxOnly.every((f) => f.criteria.includes("tax") && f.session === "2027"), "criterion filter should narrow the 2027 default view");
+  const restrictOnly = mapVisible(flags, def, C, { crit: "restrict" });
+  check(restrictOnly.length > 0 && restrictOnly.every((f) => f.criteria.includes("restrict") && f.session === "2027"), "the restrict chip should narrow the 2027 default view to individual-restriction flags");
   check(/2027 LSRs that are active or signed/.test(defaultViewSentence(flags, C)) && /2026 bills \(prior session\)/.test(defaultViewSentence(flags, C)), `default view sentence: ${defaultViewSentence(flags, C)}`);
   console.log(`✓ 2027 default: ${countShownText(shown.length, flags.length)}; 2026 chip: ${countShownText(prior.length, flags.length)}; historical: ${countShownText(hist.length, flags.length)}`);
 }

@@ -1,11 +1,13 @@
 import { FLAGS, LEGISLATORS } from "../data";
 import type { BillStatus, Criterion, Flag, Legislator, Outcome, Role, SessionFilter } from "../types";
 
-export const CRIT_LABEL: Record<Criterion, string> = { tax: "Tax / fee", reg: "Regulation" };
-export const CRIT_TAG: Record<Criterion, string> = { tax: "TAX/FEE", reg: "REG" };
+export const CRIT_ORDER: Criterion[] = ["tax", "reg", "restrict"];
+export const CRIT_LABEL: Record<Criterion, string> = { tax: "Tax / fee", reg: "Regulation", restrict: "Individual restriction" };
+export const CRIT_TAG: Record<Criterion, string> = { tax: "TAX/FEE", reg: "REG", restrict: "RESTRICT" };
 export const CRIT_LONG: Record<Criterion, string> = {
   tax: "(a) creates or raises a tax or fee",
   reg: "(b) new license, permit, mandate or reporting requirement",
+  restrict: "(c) new restriction on individuals",
 };
 export const OUTCOME_LABEL: Record<Outcome, string> = {
   killed: "killed",
@@ -58,13 +60,6 @@ export function flagById(id: string): Flag | undefined {
 export function flagsForSession(session: SessionFilter): Flag[] {
   return session === "all" ? FLAGS : FLAGS.filter((f) => f.session === session);
 }
-export function critBucket(f: Flag): "tax" | "reg" | "both" {
-  const t = f.criteria.includes("tax");
-  const r = f.criteria.includes("reg");
-  if (t && r) return "both";
-  return r ? "reg" : "tax";
-}
-
 const OUTCOME_ORDER: Outcome[] = ["killed", "signed", "override", "vetoed", "interim-study", "unconfirmed", "lsr-filed", "withdrawn", "other"];
 
 export function tallyOutcomes(flags: Flag[]): string {
@@ -85,9 +80,10 @@ export interface RecordRow {
   primeFlags: Flag[];
   primeN: number;
   coN: number;
+  /** Flags meeting each criterion. A flag can meet more than one, so these can add up to more than the flag count. */
   tax: number;
   reg: number;
-  both: number;
+  restrict: number;
   outcomes: string;
   xy: string;
   hasProv: boolean;
@@ -98,15 +94,9 @@ export function buildRecord(p: Legislator, session: SessionFilter): RecordRow {
   const mine = pool.filter((f) => roleOn(f, p.id) !== null);
   const primeFlags = mine.filter((f) => roleOn(f, p.id) === "prime");
   const coN = mine.length - primeFlags.length;
-  let tax = 0;
-  let reg = 0;
-  let both = 0;
-  mine.forEach((f) => {
-    const b = critBucket(f);
-    if (b === "both") both += 1;
-    else if (b === "reg") reg += 1;
-    else tax += 1;
-  });
+  const tax = mine.filter((f) => f.criteria.includes("tax")).length;
+  const reg = mine.filter((f) => f.criteria.includes("reg")).length;
+  const restrict = mine.filter((f) => f.criteria.includes("restrict")).length;
   const p2026 = FLAGS.filter((f) => f.session === "2026" && roleOn(f, p.id) === "prime").length;
   const p2027 = FLAGS.filter((f) => f.session === "2027" && roleOn(f, p.id) === "prime").length;
   let xy: string;
@@ -121,7 +111,7 @@ export function buildRecord(p: Legislator, session: SessionFilter): RecordRow {
     coN,
     tax,
     reg,
-    both,
+    restrict,
     outcomes: tallyOutcomes(primeFlags),
     xy,
     hasProv: primeFlags.some((f) => f.provisional),
@@ -155,6 +145,6 @@ export function critSummary(r: RecordRow): string {
   const parts: string[] = [];
   if (r.tax) parts.push(`${r.tax} tax/fee`);
   if (r.reg) parts.push(`${r.reg} regulation`);
-  if (r.both) parts.push(`${r.both} both`);
+  if (r.restrict) parts.push(`${r.restrict} individual restriction`);
   return parts.join(", ") || "—";
 }

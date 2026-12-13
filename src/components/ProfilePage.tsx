@@ -1,9 +1,10 @@
 import { useState } from "react";
 import type { SessionFilter } from "../types";
-import { buildRecord, CRIT_TAG, displayName, personById, roleOn } from "../lib/logic";
+import { buildRecord, displayName, personById, roleOn } from "../lib/logic";
 import { href } from "../lib/router";
-import { SITE } from "../config";
-import { Ext, PartialNotice, Quote, SessionChips } from "./ui";
+import { provisionalPhrase, provisionalTag } from "../lib/sessionFilter";
+import { FLAGS } from "../data";
+import { CritTags, Ext, Quote, SessionChips } from "./ui";
 
 export default function ProfilePage({ id }: { id: string }) {
   const [session, setSession] = useState<SessionFilter>("all");
@@ -31,17 +32,17 @@ export default function ProfilePage({ id }: { id: string }) {
       <p className="sub">
         {p.party} · {p.chamber} · {p.district} · {p.towns}
       </p>
-      <PartialNotice>
-        {SITE.unscreenedNote} A flag is not a judgment of the legislator. Filing is not
-        passage.
-      </PartialNotice>
+      <p className="small dim">
+        A flag is not a judgment of the legislator. Filing is not passage. See{" "}
+        <a href={href.methodology("tallies")}>how tallies are counted</a>.
+      </p>
       <div className="filters">
         <SessionChips value={session} onChange={setSession} />
       </div>
       <div className="stats">
         <div className="stat">
           <div className="stat-n mono">{r.primeN}</div>
-          <div className="stat-l">Prime flags{r.hasProv ? " (includes a provisional 2027 LSR)" : ""}</div>
+          <div className="stat-l">Prime flags{r.hasProv ? ` (includes ${provisionalPhrase(FLAGS)})` : ""}</div>
         </div>
         <div className="stat">
           <div className="stat-n mono">{r.coN}</div>
@@ -65,10 +66,12 @@ export default function ProfilePage({ id }: { id: string }) {
               <a className="mono flag-num-sm" href={href.flag(f.id)}>
                 {f.num}
               </a>
-              <span className="mono small red">{f.criteria.map((c) => CRIT_TAG[c]).join(" + ")}</span>
+              <span className="mono small red">
+                <CritTags criteria={f.criteria} />
+              </span>
               <span className="mono small dim">
                 {role === "prime" ? "Prime sponsor" : "Cosponsor"}
-                {f.provisional ? " · provisional 2027 LSR" : ""}
+                {f.provisional ? ` · ${provisionalTag(f)}` : ""}
               </span>
             </div>
             <div className="sub">{f.title}</div>

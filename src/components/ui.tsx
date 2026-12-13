@@ -2,9 +2,10 @@ import type { ReactNode } from "react";
 import type { Criterion, Evidence, SessionFilter } from "../types";
 import { CRIT_TAG, SESSION_LABEL } from "../lib/logic";
 
-export function Chip(props: { active: boolean; onClick: () => void; children: ReactNode }) {
+export function Chip(props: { active: boolean; onClick: () => void; children: ReactNode; tone?: "amber" }) {
+  const cls = ["chip", props.tone === "amber" ? "amber" : "", props.active ? "active" : ""].filter(Boolean).join(" ");
   return (
-    <button type="button" className={props.active ? "chip active" : "chip"} aria-pressed={props.active} onClick={props.onClick}>
+    <button type="button" className={cls} aria-pressed={props.active} onClick={props.onClick}>
       {props.children}
     </button>
   );
@@ -23,7 +24,16 @@ export function SessionChips(props: { value: SessionFilter; onChange: (s: Sessio
 }
 
 export function CritTags({ criteria }: { criteria: Criterion[] }) {
-  return <span className="crit-tag mono">{criteria.map((c) => CRIT_TAG[c]).join(" + ")}</span>;
+  return (
+    <span className="crit-tag mono">
+      {criteria.map((c, i) => (
+        <span key={c}>
+          {i > 0 ? " + " : ""}
+          <span className={c === "restrict" ? "crit-restrict" : undefined}>{CRIT_TAG[c]}</span>
+        </span>
+      ))}
+    </span>
+  );
 }
 
 export function Quote({ ev }: { ev: Evidence }) {

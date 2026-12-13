@@ -15,7 +15,7 @@ Never add a flag, sponsor, number or quote that you have not read on an official
 | `title` | string | Official title, copied verbatim. |
 | `town` | string | Town where the marker sits: a town the prime sponsor represents (from the official member page). Must have a point in `towns.json`. |
 | `county` | string | One of the 10 NH counties. Used by the county filter. |
-| `criteria` | array of `"tax"` \| `"reg"` | `tax` = criterion (a) creates or raises a tax or fee. `reg` = criterion (b) new license, permit, mandate or reporting requirement. |
+| `criteria` | array of `"tax"` \| `"reg"` \| `"restrict"` | `tax` = criterion (a) creates or raises a tax or fee. `reg` = criterion (b) new license, permit, mandate or reporting requirement on residents or businesses. `restrict` = criterion (c) new restriction on individuals: an individual could no longer lawfully do something they can do today, or would have to do, buy, surrender, register or get approval for something. A bill can carry more than one. Criminal-law-only bills (new crimes, penalties, drug scheduling), bans that only stop a business from selling something, and bills that loosen a rule are not flagged under (c). |
 | `sponsors` | array of `{ id, role }` | `id` = official person id (must exist in `legislators.json`). `role` = `"prime"` (exactly one) or `"co"`. Add cosponsors only if they are named on the official bill page. LSRs: prime only. |
 | `evidence` | array of `{ q, src }` | `q` = verbatim quote; `src` = where it is (e.g. `"Bill text, sec. 1 (RSA 78-A:6, I)"`). At least one. |
 | `fiscal` | string | LBA fiscal note summary (figures copied, not estimated). |
@@ -25,6 +25,7 @@ Never add a flag, sponsor, number or quote that you have not read on an official
 | `statusNote` | string, optional | Short label shown with the status, e.g. `"status unconfirmed"`, `"2027 LSR, pre-filing"`. |
 | `textUrl` | string | Official bill text page (LSRs: the LSR search). |
 | `statusUrl` | string | Official bill status page. |
+| `placeNote` | string, optional | Only with `restrict`. For a rule that applies only in one place, a short phrase starting "applies only in", e.g. `"applies only in public areas of state buildings"`. Shown on the flag card. |
 | `note` | string, optional | Plain explanation of a judgment (e.g. why an opt-in exclusion does or does not apply). |
 
 ## legislators.json — an array of Legislator

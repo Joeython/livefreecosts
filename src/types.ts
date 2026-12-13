@@ -1,6 +1,6 @@
 // Shapes of the editable JSON files in src/data. See src/data/SCHEMA.md.
 
-export type Criterion = "tax" | "reg";
+export type Criterion = "tax" | "reg" | "restrict";
 export type Role = "prime" | "co";
 export type Session = "2026" | "2027";
 export type SessionFilter = "all" | Session;
@@ -46,6 +46,8 @@ export interface Flag {
   textUrl: string;
   statusUrl: string;
   note?: string;
+  /** Optional short note for a rule that applies only in one place, e.g. "applies only in public areas of state buildings". */
+  placeNote?: string;
 }
 
 export interface Legislator {

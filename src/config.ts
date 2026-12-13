@@ -10,7 +10,7 @@ export const CURRENT_SESSION: "2026" | "2027" = "2027";
 export const SITE = {
   name: "NH Bill Map",
   tagline: "See what's been filed for your town",
-  lastUpdated: "Tuesday, Dec 10, 2026 (ET)",
+  lastUpdated: "Sunday, Dec 13, 2026 (ET)",
   methodologyVersion: "v0.3",
   // PLACEHOLDER: set a real, monitored inbox before launch.
   correctionsEmail: "corrections@livefreecosts.com",

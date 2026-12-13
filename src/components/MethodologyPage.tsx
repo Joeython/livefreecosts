@@ -5,6 +5,7 @@ import { href } from "../lib/router";
 
 const TOC: [string, string][] = [
   ["test", "The flag test"],
+  ["restrict", "Criterion (c): restrictions on individuals"],
   ["opt-in", "Opt-in exclusion"],
   ["rules", "Decision rules (Dec 7, 2026)"],
   ["examples", "What does and does not qualify"],
@@ -62,10 +63,69 @@ export default function MethodologyPage() {
           requirement on residents or businesses.
         </li>
         <li>
-          A bill meeting either criterion gets a flag. Each flag records which criterion it meets, with a quoted line or
-          fiscal-note figure.
+          <strong>(c) New restriction on individuals:</strong> once the bill takes effect, an individual could no longer
+          lawfully do something they can lawfully do today, or would have to do, buy, surrender, register or get approval
+          for something first. See the next section.
+        </li>
+        <li>
+          A bill meeting any criterion gets a flag. Each flag records which criteria it meets, with a quoted line or
+          fiscal-note figure. A bill that affects both individuals and businesses can meet both (b) and (c).
         </li>
       </ol>
+
+      <H id="restrict">Criterion (c): new restriction on individuals</H>
+      <p>
+        A bill is also flagged if, once it takes effect, an individual could no longer lawfully do something they can
+        lawfully do today, or would have to do, buy, surrender, register or get approval for something first. This covers
+        bans and limits on owning, buying, possessing, carrying, using or operating personal property, and new
+        requirements or prohibitions on personal activities. Rules that apply only on public property count, and the flag
+        notes where, for example &ldquo;applies only in public areas of state buildings&rdquo;. The test is the same for
+        every topic. It asks only what changes for the individual, not whether the restriction is popular or meant to
+        protect someone else.
+      </p>
+      <div className="proscons">
+        <div className="pc pros">
+          <div className="pc-h mono">COUNTS UNDER (c)</div>
+          <ul>
+            <li>
+              A ban on owning or buying a type of product (<a href={href.flag("2027-0570")}>LSR 2027-0570</a>,
+              armor-piercing ammunition), even though penalties would enforce it.
+            </li>
+            <li>
+              A new requirement on drivers, such as carrying insurance or wearing a seat belt (2027-1522, 2027-0864).
+            </li>
+            <li>
+              A minimum age or operating rule for something people can do today, such as the gambling age (2027-0765) or
+              e-bike operation (2027-1147).
+            </li>
+            <li>
+              A rule that applies only on public property, such as scented products in public areas of state buildings
+              (2027-1197), flagged with a place note.
+            </li>
+          </ul>
+        </div>
+        <div className="pc cons">
+          <div className="pc-h mono">DOES NOT COUNT UNDER (c)</div>
+          <ul>
+            <li>
+              Bans that only stop a business from selling something while people may still own or use it (LSR 2027-0026,
+              lab-grown meat; 2027-0494, plastic bags). These stay under (b), regulation.
+            </li>
+            <li>
+              Criminal law on its own: new crimes, criminal penalties and classifying a drug as a controlled substance.
+            </li>
+            <li>Court procedure or liability changes, such as LSR 2027-0436 (limits on lawsuits).</li>
+            <li>Bills that loosen or remove a restriction. These are never flagged.</li>
+            <li>
+              Rules that bind only government, local-option bills and election rules, as under the decision rules below.
+            </li>
+            <li>
+              Rules that apply to people only in their job, a licensed profession or a business activity stay under (b).
+              Example: <a href={href.flag("HB1252")}>HB 1252</a> (2026), English-only commercial driver&rsquo;s license tests.
+            </li>
+          </ul>
+        </div>
+      </div>
 
       <H id="opt-in">Opt-in exclusion</H>
       <p>
@@ -80,7 +140,7 @@ export default function MethodologyPage() {
 
       <H id="rules">Decision rules (Dec 7, 2026)</H>
       <p>
-        These rules settle cases the two criteria leave open. They apply to every bill and every sponsor in the same way.
+        These rules settle cases the three criteria leave open. They apply to every bill and every sponsor in the same way.
       </p>
       <ol>
         <li>
@@ -89,8 +149,9 @@ export default function MethodologyPage() {
           off the map.
         </li>
         <li>
-          <strong>Bans and prohibitions on residents or businesses are flagged as regulation</strong> (criterion b). The
-          flag quotes the line that sets the prohibition. A ban on an otherwise lawful product, sale, business practice,
+          <strong>Bans and prohibitions on businesses are flagged as regulation</strong> (criterion b), and bans and
+          limits on what individuals can do are flagged under criterion (c). The flag quotes the line that sets the
+          prohibition. A ban on an otherwise lawful product, sale, business practice,
           property use or activity is flagged, even when criminal penalties enforce it. Higher penalties, new crimes for
           conduct that is already unlawful or harms others (such as trespass, theft or fraud), and restrictions placed on
           people convicted of crimes are treated as penalties and are not flagged.
@@ -180,6 +241,9 @@ export default function MethodologyPage() {
       <H id="tallies">How legislator tallies are counted</H>
       <ul>
         <li>
+          The criteria column counts flags under each criterion; a flag that meets more than one counts under each.
+        </li>
+        <li>
           Prime-sponsor flags and cosponsor flags are counted in separate columns. The headline figure is the
           prime-sponsor count.
         </li>
@@ -209,7 +273,7 @@ export default function MethodologyPage() {
           bill's status. These counts are not a ranking.
         </li>
         <li>
-          {SITE.unscreenedNote} Legislators added in screening runs 2 and 3 have
+          {SITE.unscreenedNote} A legislator's count can change if one of those bills is flagged later. Legislators added in screening runs 2 and 3 have
           their 2026 Y counted from the official sponsor and LSR dumps (prime sponsor, HB and SB only). Their 2027 Y is shown
           as n/a when they are not a current member on the official LSR search. Towns for some cosponsors are not yet recorded; their official
           member page is linked. A few sponsors on the official sponsor list are missing from the legislator roster dump;
@@ -251,7 +315,7 @@ export default function MethodologyPage() {
           registrations and reporting duties.
         </li>
         <li>
-          <strong>Apply the test by hand.</strong> A person reads the section and decides whether criterion (a) or (b) is
+          <strong>Apply the test by hand.</strong> A person reads the section and decides whether criterion (a), (b) or (c) is
           met, and whether the opt-in exclusion applies.
         </li>
         <li>
@@ -286,6 +350,27 @@ export default function MethodologyPage() {
         January to June.
       </p>
       <div className="changelog">
+        <div className="cl-date mono">Dec 13, 2026 · share buttons on each flag</div>
+        <ul>
+          <li>
+            Each flag now has three small share buttons next to its bill or LSR number, on the map popup and on the full
+            flag card: Share on X, Share on Facebook, and Copy link. They open X or Facebook with a short, neutral post
+            and the flag&rsquo;s link already filled in, or copy that link. No share scripts or tracking are loaded.
+          </li>
+        </ul>
+        <div className="cl-date mono">Dec 11, 2026 · criterion (c) added</div>
+        <ul>
+          <li>
+            Added a third flag criterion, (c) new restriction on individuals, with its own amber RESTRICT tag and filter
+            chip. It applies the same way to every topic. Existing flags that already fit it carry the new tag, and 4 more
+            2027 LSRs were added as provisional, title-only flags. Bans that only stop a business from selling something,
+            criminal law on its own and bills that loosen a rule are not flagged under (c). A flag can now carry a short
+            place note for rules that apply only in one place.
+          </li>
+          <li>
+            Legislator records now count flags under each criterion; a flag that meets more than one counts under each.
+          </li>
+        </ul>
         <div className="cl-date mono">Dec 10, 2026 · v0.3 · 2027 LSR scan and 2027 default view</div>
         <ul>
           <li>

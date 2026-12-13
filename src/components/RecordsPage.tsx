@@ -5,8 +5,7 @@ import type { SortKey } from "../lib/logic";
 import { href } from "../lib/router";
 import { provisionalPhrase } from "../lib/sessionFilter";
 import { FLAGS } from "../data";
-import { SITE } from "../config";
-import { Chip, PartialNotice, SessionChips } from "./ui";
+import { Chip, SessionChips } from "./ui";
 
 const SORTS: [SortKey, string][] = [
   ["name", "Name"],
@@ -35,13 +34,10 @@ export default function RecordsPage() {
   return (
     <div className="page">
       <h1 className="page-title">Legislator records</h1>
-      <PartialNotice>
-        {SITE.unscreenedNote} A legislator's count can change if one of those bills is flagged later. This is not a ranking, and a flag is not a judgment of the legislator.
-      </PartialNotice>
       <p className="lead">
         Each row is a legislator who appears on at least one flagged bill in the selected session, either as prime
         sponsor or as a cosponsor named on the official bill page. The headline count is flags as prime sponsor, shown as
-        X of Y bills filed as prime sponsor. Click a row for the record. See{" "}
+        X of Y bills filed as prime sponsor. Click a row for the record. This is not a ranking, and a flag is not a judgment of the legislator. See{" "}
         <a href={href.methodology("tallies")}>how tallies are counted</a>.
       </p>
       <div className="filters">

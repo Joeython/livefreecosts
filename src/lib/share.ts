@@ -1,0 +1,36 @@
+import { href } from "./router";
+
+/** Public site origin used in shared links, so a share from localhost or a preview still points to the live site. */
+export const SHARE_ORIGIN = "https://livefreecosts.com";
+
+/** Canonical card URL, e.g. https://livefreecosts.com/#/flag/2027-0240 */
+export function flagShareUrl(id: string): string {
+  return SHARE_ORIGIN + "/" + href.flag(id);
+}
+
+// X counts any link as 23 characters. With the URL, a space before it and " via @LiveFreeCosts",
+// the text itself can be at most 280 - 1 - 23 - 19 = 237 characters.
+const X_TEXT_MAX = 280 - 1 - 23 - " via @LiveFreeCosts".length;
+
+/** Neutral share text: "<Number>: <title>. Flagged on the NH Bill Map", with long titles cut with an ellipsis. */
+export function xShareText(num: string, title: string): string {
+  const tail = ". Flagged on the NH Bill Map";
+  const t = title.trim().replace(/\.+$/, "");
+  const full = `${num}: ${t}${tail}`;
+  if (full.length <= X_TEXT_MAX) return full;
+  const room = X_TEXT_MAX - `${num}: `.length - tail.length - 1; // 1 for the ellipsis
+  let cut = t.slice(0, Math.max(0, room));
+  const sp = cut.lastIndexOf(" ");
+  if (sp > room * 0.6) cut = cut.slice(0, sp);
+  cut = cut.replace(/[\s,;:.]+$/, "");
+  return `${num}: ${cut}…${tail}`;
+}
+
+export function xIntentUrl(id: string, num: string, title: string): string {
+  const p = new URLSearchParams({ text: xShareText(num, title), url: flagShareUrl(id), via: "LiveFreeCosts" });
+  return "https://x.com/intent/post?" + p.toString();
+}
+
+export function facebookShareUrl(id: string): string {
+  return "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(flagShareUrl(id));
+}

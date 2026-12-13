@@ -1,7 +1,9 @@
 import type { Flag } from "../types";
 import { BILL_STATUS_LABEL, CRIT_LONG, CRIT_TAG, displayName, partyCode, personById, primeOf } from "../lib/logic";
 import { href } from "../lib/router";
+import { formerLsrLabel } from "../lib/sessionFilter";
 import { Ext, Quote } from "./ui";
+import ShareButtons from "./ShareButtons";
 
 /** Full flag record. Used in map popups and in the side panel. */
 export default function FlagDetail({ flag, compact = false }: { flag: Flag; compact?: boolean }) {
@@ -11,15 +13,22 @@ export default function FlagDetail({ flag, compact = false }: { flag: Flag; comp
       <div className={flag.provisional ? "eyebrow amber" : "eyebrow"}>
         {flag.session} SESSION · {flag.provisional ? "LSR · PROVISIONAL (TITLE ONLY)" : "BILL · TEXT VERIFIED"}
       </div>
-      <div className="flag-num mono">{flag.num}</div>
+      <div className="flag-num mono">
+        {flag.num}
+        {formerLsrLabel(flag) && <span className="small dim lsr-was"> · {formerLsrLabel(flag)}</span>}
+        <ShareButtons flag={flag} />
+      </div>
       <div className="flag-title">{flag.title}</div>
       <div className="tags">
         {flag.criteria.map((c) => (
-          <span key={c} className="tag mono">
+          <span key={c} className={c === "restrict" ? "tag restrict mono" : "tag mono"}>
             {CRIT_TAG[c]} · {CRIT_LONG[c]}
           </span>
         ))}
       </div>
+      {flag.placeNote && (
+        <p className="place-note small">{flag.placeNote.charAt(0).toUpperCase() + flag.placeNote.slice(1)}.</p>
+      )}
       <dl className="kv">
         <dt>Prime sponsor</dt>
         <dd>{prime ? <a href={href.record(prime.id)}>{displayName(prime)}</a> : "—"}{prime && partyCode(prime) ? ` (${partyCode(prime)})` : ""}</dd>

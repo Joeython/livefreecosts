@@ -8,7 +8,7 @@ const towns = load("towns.json");
 const errors = [];
 const err = (m) => errors.push(m);
 
-const CRIT = ["tax", "reg"];
+const CRIT = ["tax", "reg", "restrict"];
 const OUTCOMES = ["killed", "signed", "vetoed", "override", "interim-study", "unconfirmed", "lsr-filed", "withdrawn", "other"];
 const COUNTIES = ["Belknap", "Carroll", "Cheshire", "Coos", "Grafton", "Hillsborough", "Merrimack", "Rockingham", "Strafford", "Sullivan"];
 const ids = new Set();
@@ -35,7 +35,9 @@ for (const f of flags) {
   if (typeof f.provisional !== "boolean") err(`${at}: provisional must be true or false`);
   if (!COUNTIES.includes(f.county)) err(`${at}: unknown county ${f.county}`);
   if (!towns[f.town]) err(`${at}: town "${f.town}" has no point in towns.json`);
-  if (!Array.isArray(f.criteria) || !f.criteria.length || f.criteria.some((c) => !CRIT.includes(c))) err(`${at}: criteria must list "tax" and/or "reg"`);
+  if (!Array.isArray(f.criteria) || !f.criteria.length || f.criteria.some((c) => !CRIT.includes(c))) err(`${at}: criteria must list "tax", "reg" and/or "restrict"`);
+  if ("placeNote" in f && (typeof f.placeNote !== "string" || !f.placeNote.trim())) err(`${at}: placeNote must be a non-empty string`);
+  if ("placeNote" in f && !f.criteria?.includes("restrict")) err(`${at}: placeNote is only used with the "restrict" criterion`);
   if (!["active", "signed", "failed"].includes(f.billStatus)) err(`${at}: billStatus must be "active", "signed" or "failed"`);
   if ("statusNote" in f && (typeof f.statusNote !== "string" || !f.statusNote)) err(`${at}: statusNote must be a non-empty string`);
   if (!OUTCOMES.includes(f.outcome)) err(`${at}: outcome must be one of ${OUTCOMES.join(", ")}`);

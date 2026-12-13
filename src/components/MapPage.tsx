@@ -20,6 +20,7 @@ import type { BillStatus } from "../types";
 import { href } from "../lib/router";
 import FlagDetail from "./FlagDetail";
 import { Chip, CritTags } from "./ui";
+import SocialBar from "./SocialBar";
 import { SESSION_CHIPS, countShownText, inSession, visibleForFilter } from "../lib/filters";
 import { nextSession, provisionalLegend } from "../lib/sessionFilter";
 import { CURRENT_SESSION } from "../config";
@@ -188,10 +189,12 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
 
   return (
     <div className="page">
+      <SocialBar />
       <section className="hero">
         <p className="lead">
-          Each red flag is a filed bill that creates or raises a tax or fee, or adds a new license, permit, mandate or
-          reporting requirement. One written test, applied to every sponsor in every party. Every flag links to the official record.
+          Each red flag is a filed bill that creates or raises a tax or fee, adds a new license, permit, mandate or
+          reporting requirement, or puts a new restriction on what individuals can do. One written test, applied to every
+          sponsor in every party. Every flag links to the official record.
         </p>
         <div className="hero-links">
           <a className="btn" href={href.methodology()}>
@@ -215,8 +218,8 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
             ))}
           </select>
         </label>
-        {(["all", "tax", "reg"] as const).map((c) => (
-          <Chip key={c} active={crit === c} onClick={() => setCrit(c)}>
+        {(["all", "tax", "reg", "restrict"] as const).map((c) => (
+          <Chip key={c} active={crit === c} tone={c === "restrict" ? "amber" : undefined} onClick={() => setCrit(c)}>
             {c === "all" ? "All criteria" : CRIT_LABEL[c]}
           </Chip>
         ))}
@@ -313,6 +316,9 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
             </span>
             <span>
               <span className="red">▷</span> {provisionalLegend(FLAGS)}
+            </span>
+            <span>
+              <span className="crit-restrict">RESTRICT</span> new restriction on individuals
             </span>
             <span>tap a flag · tap a county to filter</span>
             {geoError && <span className="red">Boundary files failed to load.</span>}

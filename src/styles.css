@@ -218,3 +218,24 @@ h1, h2, h3 { letter-spacing: -0.02em; }
   color: var(--text);
   pointer-events: none;
 }
+
+/* Individual restriction criterion (amber) */
+:root { --amber: #f59e0b; --amber-soft: rgba(245, 158, 11, 0.12); }
+.crit-restrict { color: var(--amber); }
+.tag.restrict { color: var(--amber); border-color: rgba(245, 158, 11, 0.5); }
+.chip.amber:hover { color: var(--amber); }
+.chip.amber.active { background: var(--amber-soft); color: var(--amber); border-color: rgba(245, 158, 11, 0.5); }
+.place-note { color: var(--sub); margin: 4px 0 8px; }
+
+/* Slim social bar at the top of the map page */
+.social-bar { display: flex; align-items: center; gap: 14px; padding: 0 0 6px; min-height: 26px; font-size: 12.5px; }
+.social-link { display: inline-flex; align-items: center; gap: 6px; color: var(--sub); line-height: 1; }
+.social-link:hover { color: var(--text); text-decoration: none; }
+
+/* Share buttons next to a flag's number (Dec 13, 2026) */
+.flag-num .share-btns { display: inline-flex; align-items: center; gap: 2px; margin-left: 10px; vertical-align: middle; font-family: var(--sans); white-space: nowrap; }
+a.share-btn, button.share-btn { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; padding: 0; border: 1px solid transparent; border-radius: 6px; background: transparent; color: var(--sub); cursor: pointer; line-height: 1; }
+.share-btn:hover, .share-btn:focus-visible { color: var(--text); border-color: var(--border-strong); background: var(--panel-soft); text-decoration: none; }
+.share-btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }
+.compact .share-btn { width: 22px; height: 22px; }
+.share-copied { font-size: 11px; color: var(--sub); margin-left: 4px; min-width: 0; }
