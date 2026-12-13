@@ -239,3 +239,10 @@ a.share-btn, button.share-btn { display: inline-flex; align-items: center; justi
 .share-btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }
 .compact .share-btn { width: 22px; height: 22px; }
 .share-copied { font-size: 11px; color: var(--sub); margin-left: 4px; min-width: 0; }
+
+/* Count badge on a grouped town flag at low zoom (Dec 13, 2026) */
+.flag-group { cursor: pointer; }
+.flag-badge { position: absolute; left: 12px; top: -7px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--red); color: #fff; border: 1.5px solid var(--bg); font: 600 11px/15px var(--mono); text-align: center; box-sizing: border-box; pointer-events: none; }
+.flag-badge.hollow { background: var(--bg); color: var(--red); border-color: var(--red); }
+.flag-badge.sel { border-color: var(--cyan); }
+.legend-badge { position: static; display: inline-block; vertical-align: middle; margin-right: 4px; }

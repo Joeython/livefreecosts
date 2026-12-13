@@ -350,6 +350,15 @@ export default function MethodologyPage() {
         January to June.
       </p>
       <div className="changelog">
+        <div className="cl-date mono">Dec 13, 2026 · map opens statewide</div>
+        <ul>
+          <li>
+            The map now opens on the whole state instead of Southeast New Hampshire; the &ldquo;SE NH&rdquo; button
+            still zooms to the southeast. Zoomed out, a town with several flags is shown as one flag with a number for
+            how many it holds, so the flags no longer spill off the edge of the map. Click that flag, or zoom in, to
+            see each one. The counts, the filters and the list of flags are unchanged and still count every flag.
+          </li>
+        </ul>
         <div className="cl-date mono">Dec 13, 2026 · link previews for each flag</div>
         <ul>
           <li>

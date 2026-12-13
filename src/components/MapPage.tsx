@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { RefObject } from "react";
-import { GeoJSON, MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
+import { GeoJSON, MapContainer, Marker, Popup, TileLayer, useMap, useMapEvents } from "react-leaflet";
 import L from "leaflet";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import { FLAGS, TOWN_POINTS } from "../data";
@@ -51,6 +51,38 @@ function flagIcon(f: Flag, selected: boolean, i: number, n: number): L.DivIcon {
   });
 }
 
+/**
+ * Below this zoom, a town with several visible flags is drawn as ONE flag with a count badge instead of a
+ * fan, so the fan does not spill off the map at statewide zoom. At or above it the fan is drawn as before.
+ */
+const FAN_ZOOM = 10;
+/** Zoom used when a grouped town (or a selected flag) is opened: wide enough that the fan fits. */
+const TOWN_ZOOM = 11;
+
+/** One flag standing for a whole town at low zoom, with the number of visible flags as a badge. */
+function groupIcon(list: Flag[], selected: boolean): L.DivIcon {
+  const n = list.length;
+  const anyVerified = list.some((f) => !f.provisional);
+  const pole = selected ? "#22d3ee" : "#e4e4e7";
+  // Mixed towns look verified (solid); only towns whose flags are all provisional are hollow and dashed.
+  const fill = anyVerified ? "#ef4444" : "none";
+  const dash = anyVerified ? "" : ' stroke-dasharray="2 1.5"';
+  const html =
+    `<svg width="22" height="30" viewBox="0 0 22 30" aria-hidden="true">` +
+    (selected ? `<circle cx="5" cy="26" r="4.5" fill="none" stroke="#22d3ee" stroke-width="1.4"/>` : "") +
+    `<line x1="5" y1="26" x2="5" y2="3" stroke="${pole}" stroke-width="1.6"/>` +
+    `<path d="M5 3 L19 7.5 L5 12 Z" fill="${fill}" stroke="#ef4444" stroke-width="1.4"${dash}/>` +
+    `<circle cx="5" cy="26" r="2" fill="${pole}"/></svg>` +
+    (n > 1 ? `<span class="flag-badge${anyVerified ? "" : " hollow"}${selected ? " sel" : ""}">${n}</span>` : "");
+  return L.divIcon({
+    html,
+    className: "flag-marker flag-group",
+    iconSize: [22, 30],
+    iconAnchor: [5, 26],
+    popupAnchor: [4, -26],
+  });
+}
+
 function featureBounds(fc: GeoFC | null, name: string): L.LatLngBounds | null {
   const f = fc?.features.find((x) => x.properties.name === name);
   return f ? L.geoJSON(f as Feature).getBounds() : null;
@@ -62,9 +94,11 @@ function MapController(props: {
   counties: GeoFC | null;
   selected: Flag | null;
   markers: RefObject<Record<string, L.Marker | null>>;
+  zoom: number;
 }) {
   const map = useMap();
-  const { view, county, counties, selected, markers } = props;
+  const { view, county, counties, selected, markers, zoom } = props;
+  const openedFor = useRef<string | null>(null);
 
   useEffect(() => {
     map.fitBounds(view === "se" ? VIEW_SE_NH : VIEW_STATEWIDE, { padding: [10, 10], animate: false });
@@ -76,25 +110,50 @@ function MapController(props: {
     if (b) map.fitBounds(b, { padding: [16, 16], animate: false });
   }, [map, county, counties]);
 
+  // Bring the selected flag into view. If the map is zoomed out far enough that its town is grouped, zoom in
+  // first so the fan (and the flag's own marker) exist.
   useEffect(() => {
+    openedFor.current = null;
     if (!selected) return;
     const pt = TOWN_POINTS[selected.town];
     if (!pt) return;
     const narrow = window.matchMedia("(max-width: 900px)").matches;
+    const grouped = map.getZoom() < FAN_ZOOM;
     if (narrow) {
       // Center the marker, offset down so the popup above it has room.
-      const z = Math.max(map.getZoom(), 8);
+      const z = grouped ? TOWN_ZOOM : Math.max(map.getZoom(), 8);
       const p = map.project(pt, z).subtract([0, 110]);
       map.setView(map.unproject(p, z), z, { animate: false });
       map.getContainer().scrollIntoView({ behavior: "smooth", block: "center" });
+    } else if (grouped) {
+      map.setView(pt, TOWN_ZOOM, { animate: false });
     } else if (!map.getBounds().pad(-0.1).contains(pt)) {
       map.setView(pt, Math.max(map.getZoom(), 9), { animate: false });
     }
-    const t = window.setTimeout(() => markers.current?.[selected.id]?.openPopup(), 120);
-    return () => window.clearTimeout(t);
-    // view is a dependency so this re-runs after a SE NH / Statewide refit.
-  }, [map, selected, markers, view]);
+  }, [map, selected]);
 
+  // Open the selected flag's popup once its marker exists, i.e. once the map is zoomed in enough for the fan.
+  useEffect(() => {
+    if (!selected || zoom < FAN_ZOOM || openedFor.current === selected.id) return;
+    const t = window.setTimeout(() => {
+      const m = markers.current?.[selected.id];
+      if (m) {
+        m.openPopup();
+        openedFor.current = selected.id;
+      }
+    }, 120);
+    return () => window.clearTimeout(t);
+  }, [map, selected, markers, zoom]);
+
+  return null;
+}
+
+/** Reports the map's zoom level to the page so markers can switch between grouped and fanned. */
+function ZoomWatcher({ onZoom }: { onZoom: (z: number) => void }) {
+  const map = useMapEvents({ zoomend: () => onZoom(map.getZoom()) });
+  useEffect(() => {
+    onZoom(map.getZoom());
+  }, [map, onZoom]);
   return null;
 }
 
@@ -105,7 +164,8 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
   const session = filter.session;
   // Clicking the selected chip again (e.g. "2026 bills (prior session)") returns to the current session.
   const setSession = (s: MapSession) => setFilter({ ...filter, session: nextSession(filter.session, s, CURRENT_SESSION) });
-  const [view, setView] = useState<View>("se");
+  const [view, setView] = useState<View>("state");
+  const [zoom, setZoom] = useState(0);
   const [counties, setCounties] = useState<GeoFC | null>(null);
   const [towns, setTowns] = useState<GeoFC | null>(null);
   const [geoError, setGeoError] = useState(false);
@@ -129,11 +189,6 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
   }, []);
 
   const selected = selectedId ? flagById(selectedId) ?? null : null;
-
-  // Switch to statewide when a flag outside the SE view is opened.
-  useEffect(() => {
-    if (selected && selected.county !== "Rockingham" && county === "All") setView("state");
-  }, [selected, county]);
 
   const statuses = filter.statuses;
   const visible = useMemo(
@@ -256,7 +311,7 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
         <div className="map-card">
           <MapContainer
             className="map"
-            bounds={VIEW_SE_NH}
+            bounds={VIEW_STATEWIDE}
             scrollWheelZoom={false}
             minZoom={6}
             maxZoom={13}
@@ -282,30 +337,48 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
                 }}
               />
             )}
-            {Object.entries(byTown).map(([town, list]) =>
-              list.map((f, i) => {
-                const pt = TOWN_POINTS[town];
-                if (!pt) return null;
+            <ZoomWatcher onZoom={setZoom} />
+            {Object.entries(byTown).map(([town, list]) => {
+              const pt = TOWN_POINTS[town];
+              if (!pt) return null;
+              // Zoomed out: one flag per town, with a count. Click it to zoom in to the fan.
+              if (zoom < FAN_ZOOM) {
+                const n = list.length;
+                const label = n > 1 ? `${town}: ${n} flags. Click to zoom in.` : `${list[0].num}, ${town}`;
                 return (
                   <Marker
-                    key={f.id}
+                    key={`group-${town}`}
                     position={pt}
-                    icon={flagIcon(f, selected?.id === f.id, i, list.length)}
-                    title={`${f.num}, ${town}`}
-                    alt={`${f.num}, ${town}`}
-                    zIndexOffset={selected?.id === f.id ? 1000 : 0}
-                    ref={(m) => {
-                      markers.current[f.id] = m;
+                    icon={groupIcon(list, !!selected && list.some((f) => f.id === selected.id))}
+                    title={label}
+                    alt={label}
+                    eventHandlers={{
+                      click: (e) => {
+                        e.target._map.setView(pt, TOWN_ZOOM, { animate: true });
+                      },
                     }}
-                  >
-                    <Popup maxWidth={popupMax} minWidth={popupMin} autoPanPadding={[12, 12]}>
-                      <FlagDetail flag={f} compact />
-                    </Popup>
-                  </Marker>
+                  />
                 );
-              }),
-            )}
-            <MapController view={view} county={county} counties={counties} selected={selected} markers={markers} />
+              }
+              return list.map((f, i) => (
+                <Marker
+                  key={f.id}
+                  position={pt}
+                  icon={flagIcon(f, selected?.id === f.id, i, list.length)}
+                  title={`${f.num}, ${town}`}
+                  alt={`${f.num}, ${town}`}
+                  zIndexOffset={selected?.id === f.id ? 1000 : 0}
+                  ref={(m) => {
+                    markers.current[f.id] = m;
+                  }}
+                >
+                  <Popup maxWidth={popupMax} minWidth={popupMin} autoPanPadding={[12, 12]}>
+                    <FlagDetail flag={f} compact />
+                  </Popup>
+                </Marker>
+              ));
+            })}
+            <MapController view={view} county={county} counties={counties} selected={selected} markers={markers} zoom={zoom} />
           </MapContainer>
           <div className="map-count mono" aria-live="polite">
             {countText}
@@ -319,6 +392,9 @@ export default function MapPage({ selectedId }: { selectedId: string | null }) {
             </span>
             <span>
               <span className="crit-restrict">RESTRICT</span> new restriction on individuals
+            </span>
+            <span>
+              <span className="flag-badge legend-badge">n</span> several flags in one town: tap to zoom in
             </span>
             <span>tap a flag · tap a county to filter</span>
             {geoError && <span className="red">Boundary files failed to load.</span>}

@@ -52,7 +52,7 @@ The site uses hash routes, so it works on any static host with no rewrite rules:
 
 | URL | Page |
 |---|---|
-| `#/` | Map (opens on SE NH; "Statewide" button) |
+| `#/` | Map (opens statewide; "SE NH" button) |
 | `#/flag/HB1480` | Map with that flag selected and its popup open (shareable) |
 | `#/bills` | Flagged bills table |
 | `#/records` | Legislator records table |
