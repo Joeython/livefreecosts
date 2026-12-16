@@ -3,6 +3,7 @@
   "outputDirectory": "dist",
   "rewrites": [
     { "source": "/flag/:id", "destination": "/flag/:id/index.html" },
+    { "source": "/rep/:id", "destination": "/rep/:id/index.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

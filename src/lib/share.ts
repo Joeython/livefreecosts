@@ -9,6 +9,14 @@ export function flagShareUrl(id: string): string {
   return SHARE_ORIGIN + "/flag/" + encodeURIComponent(id);
 }
 
+/**
+ * Shareable legislator record URL, e.g. https://livefreecosts.com/rep/9874. That static page (built by
+ * scripts/build-og.mjs) carries the record's link-preview image and sends people on to #/records/<id>.
+ */
+export function repShareUrl(id: string): string {
+  return SHARE_ORIGIN + "/rep/" + encodeURIComponent(id);
+}
+
 // X counts any link as 23 characters. With the URL, a space before it and " via @LiveFreeCosts",
 // the text itself can be at most 280 - 1 - 23 - 19 = 237 characters.
 const X_TEXT_MAX = 280 - 1 - 23 - " via @LiveFreeCosts".length;
@@ -34,4 +42,18 @@ export function xIntentUrl(id: string, num: string, title: string): string {
 
 export function facebookShareUrl(id: string): string {
   return "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(flagShareUrl(id));
+}
+
+/** Neutral share text for a legislator record: "Legislator record: Rep. Lucius Parshall (D, Cheshire 8). Flagged bills on the NH Bill Map". */
+export function repShareText(name: string, where: string): string {
+  return "Legislator record: " + name + " (" + where + "). Flagged bills on the NH Bill Map";
+}
+
+export function repXIntentUrl(id: string, name: string, where: string): string {
+  const p = new URLSearchParams({ text: repShareText(name, where), url: repShareUrl(id), via: "LiveFreeCosts" });
+  return "https://x.com/intent/post?" + p.toString();
+}
+
+export function repFacebookShareUrl(id: string): string {
+  return "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(repShareUrl(id));
 }

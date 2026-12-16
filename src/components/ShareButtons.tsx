@@ -1,6 +1,14 @@
 import { useEffect, useRef, useState, type SyntheticEvent } from "react";
-import type { Flag } from "../types";
-import { facebookShareUrl, flagShareUrl, xIntentUrl } from "../lib/share";
+import type { Flag, Legislator } from "../types";
+import { displayName, partyCode } from "../lib/logic";
+import {
+  facebookShareUrl,
+  flagShareUrl,
+  repFacebookShareUrl,
+  repShareUrl,
+  repXIntentUrl,
+  xIntentUrl,
+} from "../lib/share";
 
 function copyFallback(text: string): boolean {
   try {
@@ -19,14 +27,36 @@ function copyFallback(text: string): boolean {
   }
 }
 
-/** Small inline share icons (X, Facebook, copy link) shown next to a flag's number. Plain links only. */
-export default function ShareButtons({ flag }: { flag: Flag }) {
+/**
+ * Small inline share icons (X, Facebook, copy link) shown next to a flag's number, or next to a legislator's
+ * name on their record page. Plain links only.
+ */
+export default function ShareButtons(props: { flag: Flag } | { person: Legislator }) {
+  let label: string;
+  let url: string;
+  let xHref: string;
+  let fbHref: string;
+  if ("flag" in props) {
+    const { flag } = props;
+    label = flag.num;
+    url = flagShareUrl(flag.id);
+    xHref = xIntentUrl(flag.id, flag.num, flag.title);
+    fbHref = facebookShareUrl(flag.id);
+  } else {
+    const { person } = props;
+    const code = partyCode(person);
+    // The roster sometimes has no first name and the data says "(not listed)"; leave that placeholder out of the post text.
+    const name = displayName(person).replace(" (not listed)", "");
+    label = name + "'s record";
+    url = repShareUrl(person.id);
+    xHref = repXIntentUrl(person.id, name, code ? code + ", " + person.district : person.district);
+    fbHref = repFacebookShareUrl(person.id);
+  }
   const [copied, setCopied] = useState<"idle" | "ok" | "fail">("idle");
   const timer = useRef<number | undefined>(undefined);
   useEffect(() => () => window.clearTimeout(timer.current), []);
 
   async function copy() {
-    const url = flagShareUrl(flag.id);
     let ok = false;
     try {
       if (navigator.clipboard?.writeText) {
@@ -46,13 +76,13 @@ export default function ShareButtons({ flag }: { flag: Flag }) {
   const stop = (e: SyntheticEvent) => e.stopPropagation();
 
   return (
-    <span className="share-btns" role="group" aria-label={`Share ${flag.num}`} onClick={stop} onDoubleClick={stop}>
+    <span className="share-btns" role="group" aria-label={`Share ${label}`} onClick={stop} onDoubleClick={stop}>
       <a
         className="share-btn"
-        href={xIntentUrl(flag.id, flag.num, flag.title)}
+        href={xHref}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`Share ${flag.num} on X`}
+        aria-label={`Share ${label} on X`}
         title="Share on X"
       >
         <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false">
@@ -64,10 +94,10 @@ export default function ShareButtons({ flag }: { flag: Flag }) {
       </a>
       <a
         className="share-btn"
-        href={facebookShareUrl(flag.id)}
+        href={fbHref}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`Share ${flag.num} on Facebook`}
+        aria-label={`Share ${label} on Facebook`}
         title="Share on Facebook"
       >
         <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false">
@@ -81,7 +111,7 @@ export default function ShareButtons({ flag }: { flag: Flag }) {
         type="button"
         className="share-btn"
         onClick={copy}
-        aria-label={`Copy link to ${flag.num}`}
+        aria-label={`Copy link to ${label}`}
         title="Copy link"
       >
         <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false">

@@ -236,7 +236,7 @@ h1, h2, h3 { letter-spacing: -0.02em; }
 .social-link:hover { color: var(--text); text-decoration: none; }
 
 /* Share buttons next to a flag's number (Dec 13, 2026) */
-.flag-num .share-btns { display: inline-flex; align-items: center; gap: 2px; margin-left: 10px; vertical-align: middle; font-family: var(--sans); white-space: nowrap; }
+.flag-num .share-btns, .page-title .share-btns { display: inline-flex; align-items: center; gap: 2px; margin-left: 10px; vertical-align: middle; font-family: var(--sans); white-space: nowrap; }
 a.share-btn, button.share-btn { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; padding: 0; border: 1px solid transparent; border-radius: 6px; background: transparent; color: var(--sub); cursor: pointer; line-height: 1; }
 .share-btn:hover, .share-btn:focus-visible { color: var(--text); border-color: var(--border-strong); background: var(--panel-soft); text-decoration: none; }
 .share-btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }

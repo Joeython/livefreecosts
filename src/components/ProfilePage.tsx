@@ -5,6 +5,7 @@ import { href } from "../lib/router";
 import { provisionalPhrase, provisionalTag } from "../lib/sessionFilter";
 import { FLAGS } from "../data";
 import { CritTags, Ext, Quote, SessionChips } from "./ui";
+import ShareButtons from "./ShareButtons";
 
 export default function ProfilePage({ id }: { id: string }) {
   const [session, setSession] = useState<SessionFilter>("all");
@@ -28,7 +29,10 @@ export default function ProfilePage({ id }: { id: string }) {
         </a>
       </div>
       <div className="eyebrow">LEGISLATOR RECORD</div>
-      <h1 className="page-title">{displayName(p)}</h1>
+      <h1 className="page-title">
+        {displayName(p)}
+        <ShareButtons person={p} />
+      </h1>
       <p className="sub">
         {p.party} · {p.chamber} · {p.district} · {p.towns}
       </p>

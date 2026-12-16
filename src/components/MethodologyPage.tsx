@@ -350,6 +350,17 @@ export default function MethodologyPage() {
         January to June.
       </p>
       <div className="changelog">
+        <div className="cl-date mono">Dec 14, 2026 · link previews for each legislator record</div>
+        <ul>
+          <li>
+            Each legislator record now has its own link, livefreecosts.com/rep/ followed by the legislator&rsquo;s
+            official General Court id (for example livefreecosts.com/rep/9874), that opens their record. When that link
+            is posted on X, Facebook or other sites, the preview shows a picture of the record: name, party, district,
+            towns, and the same flag counts the record page shows. The record page now has the same three share buttons
+            as the flags: Share on X, Share on Facebook, and Copy link. A flag is not a judgment of the legislator, and
+            the images are made when the site is built from the same data as the map.
+          </li>
+        </ul>
         <div className="cl-date mono">Dec 13, 2026 · statewide map fits New Hampshire more closely</div>
         <ul>
           <li>
