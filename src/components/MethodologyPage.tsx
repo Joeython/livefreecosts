@@ -350,6 +350,20 @@ export default function MethodologyPage() {
         January to June.
       </p>
       <div className="changelog">
+        <div className="cl-date mono">Dec 15, 2026 · weekly update: 2 requests got bill numbers, 1 withdrawn, 6 new provisional flags</div>
+        <ul>
+          <li>
+            Weekly check of the official LSR list. Two flagged 2027 requests now have bill numbers and released text, and
+            both still meet the flag test: LSR 2027-0298 is now SB 44 (kratom) and LSR 2027-0254 is now SB 24 (charity game
+            dates). They are now shown as solid verified flags, and their links are unchanged. LSR 2027-1251 (septage haulers)
+            was withdrawn by its sponsor, so it is marked withdrawn and shown under Failed.
+          </li>
+          <li>
+            Six requests that met the flag test but were held because their sponsors&rsquo; details were not yet listed now
+            have sponsor information and were added as provisional (title only) flags: LSR 2027-0864, 2027-1264, 2027-1391,
+            2027-1486, 2027-1491 and 2027-1559. Flags on 2027 requests stay provisional until the bill text is released.
+          </li>
+        </ul>
         <div className="cl-date mono">Dec 14, 2026 · link previews for each legislator record</div>
         <ul>
           <li>

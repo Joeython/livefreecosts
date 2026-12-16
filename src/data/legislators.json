@@ -2921,7 +2921,7 @@
     "y2026": 4,
     "y2027": 8,
     "district": "Strafford 10",
-    "towns": "Not yet recorded here; see the official member page",
+    "towns": "Durham",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=10896"
   },
   {
@@ -3547,5 +3547,96 @@
     "district": "Merrimack 30",
     "towns": "Not yet recorded here; see the official member page",
     "pageUrl": "https://gc.nh.gov/house/members/member.aspx?pid=9167"
+  },
+  {
+    "id": "11897",
+    "last": "Creighton",
+    "first": "Jim",
+    "honor": "Sen.",
+    "party": "R",
+    "chamber": "Senate",
+    "y2026": null,
+    "y2027": 2,
+    "district": "Senate District 8",
+    "towns": "Acworth, Antrim, Bennington, Charlestown, Claremont, Croydon, Deering, Dunbarton, Francestown, Gilsum, Langdon, Lempster, Marlow, Newport, Stoddard, Sunapee, Unity, Washington, Weare, and Windsor",
+    "pageUrl": "https://gc.nh.gov/senate/members/webpages/district08.aspx"
+  },
+  {
+    "id": "11716",
+    "last": "Quinno",
+    "first": "Jason",
+    "honor": "Rep.",
+    "party": "D",
+    "chamber": "House",
+    "district": "Merrimack 30",
+    "towns": "Concord Wards: 5, 6, 7, 8",
+    "y2026": null,
+    "y2027": 9,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?member=409439"
+  },
+  {
+    "id": "11746",
+    "last": "McCoy",
+    "first": "Molly",
+    "honor": "Rep.",
+    "party": "D",
+    "chamber": "House",
+    "district": "Rockingham 29",
+    "towns": "Hampton",
+    "y2026": null,
+    "y2027": 1,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?member=409406"
+  },
+  {
+    "id": "11867",
+    "last": "Randell",
+    "first": "George",
+    "honor": "Rep.",
+    "party": "I",
+    "chamber": "House",
+    "district": "Carroll 8",
+    "towns": "Brookfield, Eaton, Effingham, Freedom, Madison, Moultonborough, Tamworth, Wakefield",
+    "y2026": null,
+    "y2027": 1,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?member=409441"
+  },
+  {
+    "id": "11671",
+    "last": "O'Loughlin",
+    "first": "Samantha",
+    "honor": "Rep.",
+    "party": "D",
+    "chamber": "House",
+    "district": "Hillsborough 10",
+    "towns": "Nashua Ward: 9",
+    "y2026": null,
+    "y2027": 4,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?member=409426"
+  },
+  {
+    "id": "11766",
+    "last": "McIsaac",
+    "first": "Justin",
+    "honor": "Rep.",
+    "party": "D",
+    "chamber": "House",
+    "district": "Strafford 19",
+    "towns": "Rochester Wards: 1, 2, 3, 4, 6",
+    "y2026": null,
+    "y2027": 2,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?member=409410"
+  },
+  {
+    "id": "11668",
+    "last": "Bangs Pedersen",
+    "first": "Charlene",
+    "honor": "Rep.",
+    "party": "D",
+    "chamber": "House",
+    "district": "Hillsborough 7",
+    "towns": "Nashua Ward: 7",
+    "y2026": null,
+    "y2027": 1,
+    "pageUrl": "https://gc.nh.gov/house/members/member.aspx?member=409433"
   }
 ]

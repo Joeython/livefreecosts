@@ -32,7 +32,10 @@ const labels = (current) => buildSessionChips(flags, current).map((c) => `${c.va
 // With CURRENT_SESSION = 2026
 let chips = buildSessionChips(flags, "2026");
 check(chips.some((c) => c.value === "2026" && c.label === "2026 bills (current)"), "2026 current chip missing (current=2026)");
-check(chips.some((c) => c.value === "2027" && c.label === "2027 LSRs (provisional)"), "2027 provisional chip missing (current=2026)");
+// Dec 15, 2026: two 2027 LSRs are now numbered bills, so the 2027 chip reads "2027 bills" unless every 2027 item is provisional.
+const allProv2027 = flags.filter((f) => f.session === "2027").every((f) => f.provisional);
+const later2027Label = allProv2027 ? "2027 LSRs (provisional)" : "2027 bills";
+check(chips.some((c) => c.value === "2027" && c.label === later2027Label), `2027 chip missing or mislabelled (current=2026): expected "${later2027Label}"`);
 check(!chips.some((c) => c.value === "prior"), "Prior sessions chip should not appear when no earlier session exists");
 check(sessionMatches("2026", "2026", "2026") && !sessionMatches("2027", "2026", "2026"), "default 2026 filter wrong");
 
@@ -40,7 +43,9 @@ check(sessionMatches("2026", "2026", "2026") && !sessionMatches("2027", "2026", 
 chips = buildSessionChips(flags, "2027");
 check(chips.some((c) => c.value === "2027" && c.label === "2027 bills (current)" ) || chips.some((c) => c.value === "2027" && c.group === "current"), "2027 should be the current-session chip when current=2027");
 check(chips.some((c) => c.value === "prior" && c.label === "2026 bills (prior session)"), `prior-session chip should read "2026 bills (prior session)" when current=2027 (${labels("2027").join(", ")})`);
-check(chips.some((c) => c.value === "2027" && c.label === "2027 LSRs (current)"), "current chip should read \"2027 LSRs (current)\" while every 2027 item is a provisional LSR");
+const y27 = flags.filter((f) => f.session === "2027");
+const noun2027 = y27.every((f) => f.provisional) ? "2027 LSRs" : y27.some((f) => f.provisional) ? "2027 bills + LSRs" : "2027 bills";
+check(chips.some((c) => c.value === "2027" && c.label === `${noun2027} (current)`), `current chip should read "${noun2027} (current)" (${labels("2027").join(", ")})`);
 check(buildSessionChips([...flags, { session: "2025", provisional: false }], "2027").some((c) => c.value === "prior" && c.label === "Prior sessions"), "several earlier sessions should share one \"Prior sessions\" chip");
 check(!chips.some((c) => c.value === "2026"), "2026 should not have its own chip when current=2027; it belongs under Prior sessions");
 const y2026 = flags.filter((f) => f.session === "2026");
@@ -110,14 +115,18 @@ console.log(`✓ session filter logic: CURRENT_SESSION in config = ${configured}
 
   // LSR id kept beside the bill number
   check(formerLsrLabel(synth[0]) === "was LSR 2027-9001", "numbered bill from an LSR should show 'was LSR 2027-9001'");
-  check(formerLsrLabel(y2027[0]) === "", "a provisional LSR should not show a 'was LSR' label");
+  check(y2027.filter((f) => f.provisional).every((f) => formerLsrLabel(f) === ""), "a provisional LSR should not show a 'was LSR' label");
+  check(y2027.filter((f) => f.lsr).every((f) => formerLsrLabel(f) === `was LSR ${f.lsr}`), "a numbered 2027 bill should show 'was LSR <id>'");
 
   // Derived display text
-  check(sessionEyebrow(flags) === "NEW HAMPSHIRE · 2026 SESSION + 2027 LSRS", `eyebrow text changed: ${sessionEyebrow(flags)}`);
+  const eyebrowWant = `NEW HAMPSHIRE · 2026 SESSION${y2027.some((f) => !f.provisional) ? " + 2027 SESSION" : ""}${y2027.some((f) => f.provisional) ? " + 2027 LSRS" : ""}`;
+  check(sessionEyebrow(flags) === eyebrowWant, `eyebrow text changed: ${sessionEyebrow(flags)} (expected ${eyebrowWant})`);
   const n26 = flags.filter((f) => f.session === "2026").length;
-  const n27 = flags.filter((f) => f.session === "2027" && f.billStatus !== "failed").length;
+  const n27 = flags.filter((f) => f.session === "2027" && f.provisional && f.billStatus !== "failed").length;
   const w27 = flags.filter((f) => f.session === "2027" && f.billStatus === "failed").length;
-  check(sessionCountParts(flags).join(" and ") === `${n26} verified 2026 bills and ${n27} provisional 2027 LSRs${w27 ? ` (plus ${w27} withdrawn)` : ""}`, `count line changed: ${sessionCountParts(flags).join(" and ")}`);
+  const v27 = flags.filter((f) => f.session === "2027" && !f.provisional).length;
+  const countWant = [`${n26} verified 2026 bills`, ...(v27 ? [`${v27} verified 2027 bill${v27 === 1 ? "" : "s"}`] : []), `${n27} provisional 2027 LSRs${w27 ? ` (plus ${w27} withdrawn)` : ""}`].join(" and ");
+  check(sessionCountParts(flags).join(" and ") === countWant, `count line changed: ${sessionCountParts(flags).join(" and ")} (expected ${countWant})`);
   // After every 2027 LSR is numbered: only the synthetic numbered bills remain in 2027.
   const afterNumbering = all.filter((f) => f.session !== "2027" || !f.provisional);
   check(sessionEyebrow(afterNumbering) === "NEW HAMPSHIRE · 2026 SESSION + 2027 SESSION", `eyebrow after numbering: ${sessionEyebrow(afterNumbering)}`);
@@ -134,7 +143,8 @@ console.log(`✓ session filter logic: CURRENT_SESSION in config = ${configured}
   const want27 = flags.filter((f) => f.session === "2027" && f.billStatus !== "failed");
   check(shown.length === want27.length && shown.every((f) => f.session === "2027"), "default view must be the 2027 active/signed items only");
   check(shown.length > 2, "default view should include the newly added 2027 LSRs");
-  check(shown.filter((f) => f.provisional).length === shown.length, "every 2027 item is still a provisional LSR (hollow marker)");
+  // Dec 15, 2026: SB 44 and SB 24 are numbered 2027 bills (solid markers); every other active 2027 item is still provisional.
+  check(shown.filter((f) => !f.provisional).every((f) => f.lsr), "a non-provisional 2027 item in the default view must be a numbered bill that kept its LSR id");
   // Withdrawn LSRs are failed: hidden by default, shown with Show historical.
   const withdrawn = flags.filter((f) => f.outcome === "withdrawn");
   check(withdrawn.every((f) => f.billStatus === "failed"), "withdrawn LSRs must have billStatus failed");
@@ -162,7 +172,7 @@ console.log(`✓ session filter logic: CURRENT_SESSION in config = ${configured}
   check(taxOnly.every((f) => f.criteria.includes("tax") && f.session === "2027"), "criterion filter should narrow the 2027 default view");
   const restrictOnly = mapVisible(flags, def, C, { crit: "restrict" });
   check(restrictOnly.length > 0 && restrictOnly.every((f) => f.criteria.includes("restrict") && f.session === "2027"), "the restrict chip should narrow the 2027 default view to individual-restriction flags");
-  check(/2027 LSRs that are active or signed/.test(defaultViewSentence(flags, C)) && /2026 bills \(prior session\)/.test(defaultViewSentence(flags, C)), `default view sentence: ${defaultViewSentence(flags, C)}`);
+  check(new RegExp(`${noun2027.replace(/[+]/g, "\\+")} that are active or signed`).test(defaultViewSentence(flags, C)) && /2026 bills \(prior session\)/.test(defaultViewSentence(flags, C)), `default view sentence: ${defaultViewSentence(flags, C)}`);
   console.log(`✓ 2027 default: ${countShownText(shown.length, flags.length)}; 2026 chip: ${countShownText(prior.length, flags.length)}; historical: ${countShownText(hist.length, flags.length)}`);
 }
 

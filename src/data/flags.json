@@ -8628,8 +8628,9 @@
   {
     "id": "2027-0254",
     "session": "2027",
-    "provisional": true,
-    "num": "LSR 2027-0254",
+    "provisional": false,
+    "num": "SB 24",
+    "lsr": "2027-0254",
     "title": "limiting the game dates available to charities at gaming facilities.",
     "town": "Hampstead",
     "county": "Rockingham",
@@ -8640,27 +8641,56 @@
       {
         "id": "926",
         "role": "prime"
+      },
+      {
+        "id": "35",
+        "role": "co"
+      },
+      {
+        "id": "11897",
+        "role": "co"
+      },
+      {
+        "id": "8745",
+        "role": "co"
+      },
+      {
+        "id": "11459",
+        "role": "co"
+      },
+      {
+        "id": "10604",
+        "role": "co"
+      },
+      {
+        "id": "11458",
+        "role": "co"
       }
     ],
     "evidence": [
       {
-        "q": "limiting the game dates available to charities at gaming facilities.",
-        "src": "LSR title (text not yet released)"
+        "q": "Each licensee operating historic horse racing machines must contract with 2 licensed charitable organizations for each game date .",
+        "src": "Bill text, sec. 1 (RSA 284:23, I(d))"
+      },
+      {
+        "q": "The game operator employer shall [ receive less than ] equally distribute 35 percent of the daily gross revenues from any games of chance minus any prizes paid, to the licensed charitable organizations or host community partnering with the game operator on that date .",
+        "src": "Bill text, sec. 7 (RSA 287-D:19, III(f))"
       }
     ],
-    "fiscal": "No text or fiscal note released yet.",
-    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
-    "outcome": "lsr-filed",
+    "fiscal": "No fiscal note (not an FN bill).",
+    "status": "Senate: in committee (Ways and Means), status date 12/11/2026; date introduced 01/06/2027",
+    "outcome": "unconfirmed",
     "billStatus": "active",
-    "statusNote": "2027 LSR, pre-filing",
-    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
-    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+    "statusNote": "2027 bill, in committee",
+    "textUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=255&sy=2027&txtFormat=html",
+    "statusUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=254&sy=2027&txtsessionyear=2027"
   },
   {
     "id": "2027-0298",
     "session": "2027",
-    "provisional": true,
-    "num": "LSR 2027-0298",
+    "provisional": false,
+    "num": "SB 44",
+    "lsr": "2027-0298",
     "title": "classifying kratom as a schedule I controlled drug.",
     "town": "Sandown",
     "county": "Rockingham",
@@ -8671,21 +8701,38 @@
       {
         "id": "8745",
         "role": "prime"
+      },
+      {
+        "id": "10604",
+        "role": "co"
+      },
+      {
+        "id": "8749",
+        "role": "co"
+      },
+      {
+        "id": "9272",
+        "role": "co"
+      },
+      {
+        "id": "10692",
+        "role": "co"
       }
     ],
     "evidence": [
       {
-        "q": "classifying kratom as a schedule I controlled drug.",
-        "src": "LSR title (text not yet released)"
+        "q": "the commissioner of the department of health and human services shall include, within 30 days of the effective date of this section, kratom in schedule I through rules adopted pursuant to RSA 318-B:1-a.",
+        "src": "Bill text, sec. 1 (RSA 318-B:1-d, II)"
       }
     ],
-    "fiscal": "No text or fiscal note released yet.",
-    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
-    "outcome": "lsr-filed",
+    "fiscal": "LBA fiscal note: state revenue $0 (FY 2027-2030); state, county and local potential costs indeterminable (criminal penalty impact on judicial and correctional systems).",
+    "status": "Senate: in committee (Judiciary), status date 12/14/2026; date introduced 01/06/2027",
+    "outcome": "unconfirmed",
     "billStatus": "active",
-    "statusNote": "2027 LSR, pre-filing",
-    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
-    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+    "statusNote": "2027 bill, in committee",
+    "textUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=299&sy=2027&txtFormat=html",
+    "statusUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=298&sy=2027&txtsessionyear=2027",
+    "note": "Flagged under (b) only: scheduling bans sale. Drug scheduling is excluded from (c)."
   },
   {
     "id": "2027-0345",
@@ -9928,12 +9975,12 @@
       }
     ],
     "fiscal": "No text or fiscal note released yet.",
-    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 10, 2026",
-    "outcome": "lsr-filed",
-    "billStatus": "active",
-    "statusNote": "2027 LSR, pre-filing",
-    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
-    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+    "status": "Withdrawn LSR: listed on the official \"Withdrawn LSRs\" page (gc.nh.gov), checked Dec 15, 2026",
+    "outcome": "withdrawn",
+    "billStatus": "failed",
+    "statusNote": "2027 LSR, withdrawn",
+    "textUrl": "https://gc.nh.gov/lsr_search/lsr_results.aspx?i=1",
+    "statusUrl": "https://gc.nh.gov/lsr_search/lsr_results.aspx?i=1"
   },
   {
     "id": "2027-1277",
@@ -10561,5 +10608,197 @@
     "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
     "note": "Bans a product in public areas of state buildings (criterion c).",
     "placeNote": "applies only in public areas of state buildings"
+  },
+  {
+    "id": "2027-0864",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-0864",
+    "title": "requiring the use of seat belts during the operation of motor vehicles.",
+    "town": "Concord",
+    "county": "Merrimack",
+    "criteria": [
+      "reg",
+      "restrict"
+    ],
+    "sponsors": [
+      {
+        "id": "11716",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring the use of seat belts during the operation of motor vehicles.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 15, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1264",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1264",
+    "title": "establishing a state short-term rental registry.",
+    "town": "Hampton",
+    "county": "Rockingham",
+    "criteria": [
+      "reg",
+      "restrict"
+    ],
+    "sponsors": [
+      {
+        "id": "11746",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing a state short-term rental registry.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 15, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1391",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1391",
+    "title": "prohibiting the use and sale of the herbicide paraquat.",
+    "town": "Moultonborough",
+    "county": "Carroll",
+    "criteria": [
+      "reg",
+      "restrict"
+    ],
+    "sponsors": [
+      {
+        "id": "11867",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the use and sale of the herbicide paraquat.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 15, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1486",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1486",
+    "title": "establishing a minimum age required to operate certain electric bicycles and adding requirements relative to the operation of certain electric bicycles.",
+    "town": "Nashua",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg",
+      "restrict"
+    ],
+    "sponsors": [
+      {
+        "id": "11671",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "establishing a minimum age required to operate certain electric bicycles",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 15, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1491",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1491",
+    "title": "prohibiting the use of rodenticides in outdoor residential settings.",
+    "town": "Rochester",
+    "county": "Strafford",
+    "criteria": [
+      "reg",
+      "restrict"
+    ],
+    "sponsors": [
+      {
+        "id": "11766",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "prohibiting the use of rodenticides in outdoor residential settings.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 15, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
+  },
+  {
+    "id": "2027-1559",
+    "session": "2027",
+    "provisional": true,
+    "num": "LSR 2027-1559",
+    "title": "reestablishing certain multi-pollutant emission standards promulgated by the Environmental Protection Agency for certain motor vehicles and requiring vehicle inspection of such vehicles to ensure compliance.",
+    "town": "Nashua",
+    "county": "Hillsborough",
+    "criteria": [
+      "reg",
+      "restrict"
+    ],
+    "sponsors": [
+      {
+        "id": "11668",
+        "role": "prime"
+      }
+    ],
+    "evidence": [
+      {
+        "q": "requiring vehicle inspection of such vehicles to ensure compliance.",
+        "src": "LSR title (text not yet released)"
+      }
+    ],
+    "fiscal": "No text or fiscal note released yet.",
+    "status": "Filed as a 2027 LSR; bill text not yet public as of Dec 15, 2026",
+    "outcome": "lsr-filed",
+    "billStatus": "active",
+    "statusNote": "2027 LSR, pre-filing",
+    "textUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx",
+    "statusUrl": "https://gc.nh.gov/lsr_search/LSR_Results.aspx"
   }
 ]
